@@ -8,18 +8,23 @@ This is the user manual of the ORLANDOviols consort box, or in short
 
 Before powering on the device you need to connect all components:
 
-1. Connect the network cable.
+1. Connect the network cable.<br/>
+   ![network connection](con1.jpg)
 
 2. Connect the external sound card via USB cable. Any USB socket can
-   be used.
+   be used.<br/>
+   ![USB connection](con2.jpg)
 
-3. Connect a microphone with the microphone input of your sound card.
+3. Connect a microphone with the microphone input of your sound card.<br/>
+   ![XLR connection](con3.jpg)
 
 4. If you also use an electric output of the instrument (e.g.,
    electric viol, bass or guitar), you may connect it with the second
-   input.
+   input.<br/>
+   ![instrument connection](con4.jpg)
 
-5. Connect the headphones.
+5. Connect the headphones.<br/>
+   ![headphones connection](con5.jpg)
 
 
 ## Powering on and off
@@ -56,6 +61,8 @@ powering on your device it should be listed as an unclaimed
 device. You may need to reload the web page. You can click on the
 device ID (MAC address) to claim the device.
 
+![claim a device](unclaimed.png)
+
 When your device does not appear as unclaimed device this may have
 several reasons. First check that your device is properly connected to
 the internet, and that your router allows outgoing network connections
@@ -78,6 +85,8 @@ label will be visible to other users. In the 'audio settings' you can
 change all parameters related to the audio setup of your device, e.g.,
 connections, reverb rendering etc. In the 'network settings' you will
 find parameters related to the network connection.
+
+![device settings](settings.png)
 
 #### Audio settings
 
@@ -136,6 +145,8 @@ the changes made on the web portal will be applied in your device.
 Only rooms open to the public, or rooms belonging to one of your
 groups will be displayed. If you own a room you may also change the
 room acoustic parameters or its name.
+
+![enter a room](enterroom.png)
 
 ## Network structure
 
