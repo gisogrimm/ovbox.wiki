@@ -71,7 +71,8 @@ portal page. If all this does not show your device, it might have been
 claimed by another user. In that case you can contact the portal
 administrator or any ensemble member. Please provide the MAC address
 of your device (you may find that information in the settings of your
-router).
+router). If you accidentally claimed a device which is not yours
+please click 'not my device'.
 
 Once the device is connected with your account, you will find it in
 the list of your devices.
