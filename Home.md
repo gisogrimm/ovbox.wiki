@@ -8,7 +8,7 @@ This is the user manual of the ORLANDOviols consort box, or in short
 
 Before powering on the device you need to connect all components:
 
-1. Connect the network cable.<br/>
+1. Connect the network cable. Attach one end to the network socket of the Raspberry Pi, and the other end to a LAN socket of your router or another active LAN socket in your room.<br/>
    ![network connection](con1.jpg)
 
 2. Connect the external sound card via USB cable. Any USB socket can
@@ -29,16 +29,18 @@ Before powering on the device you need to connect all components:
 
 ## Powering on and off
 
-Some USB powered sound cards to not startup properly when the phantom
+Some USB powered sound cards do not startup properly when the phantom
 power is switched on while powering on. Therefore always switch off
 the phantom power before switching on the device. Also make sure that
-all connections are established - the software will not autodetect the
-soundcard when connected after starting the system.
+all connections are established - the software will not auto-detect the
+sound card when connected after starting the system.
 
 To switch on the device, simply connect it with the power outlet. It
-takes about one minute to boot and connect to the service.
+takes about one minute to boot and connect to the service. Once the
+sound card is activated (the control light of the sound card is on),
+you may switch on the phantom power.
 
-The correct way to power off the device depends on your device: The
+The correct way to power off the system depends on your device: The
 first generation contained a power off button to shut down the
 system. Shortly after pressing the button the LED of the sound card
 will switch off, and the green light on the Raspberry Pi will stop
@@ -55,8 +57,8 @@ any warranty).
 
 ### Connecting your device with your account
 
-If you have a new device this device needs to be connected with your
-account. To do so, you may log onto the web portal. Shortly after
+If you start your device for the first time, it needs to be linked
+with your account. To do so, log onto the web portal. Shortly after
 powering on your device it should be listed as an unclaimed
 device. You may need to reload the web page. You can click on the
 device ID (MAC address) to claim the device.
@@ -70,9 +72,10 @@ the internet, and that your router allows outgoing network connections
 portal page. If all this does not show your device, it might have been
 claimed by another user. In that case you can contact the portal
 administrator or any ensemble member. Please provide the MAC address
-of your device (you may find that information in the settings of your
-router). If you accidentally claimed a device which is not yours
-please click 'not my device' in the device settings dialog.
+of your device if possible (you may find that information in the
+settings of your router). If you accidentally claimed a device which
+is not yours please click 'not my device' in the device settings
+dialog.
 
 Once the device is connected with your account, you will find it in
 the list of your devices.
@@ -81,25 +84,26 @@ the list of your devices.
 
 After selecting your device, you may change the device settings. In
 the device settings dialog you will find three sections: general
-settings, currently only the human-readable label of your device. This
-label will be visible to other users. In the 'audio settings' you can
-change all parameters related to the audio setup of your device, e.g.,
-connections, reverb rendering etc. In the 'network settings' you will
-find parameters related to the network connection.
+settings - currently only the human-readable label of your
+device. This label will be visible to other users. In the 'audio
+settings' you can change all parameters related to the audio setup of
+your device, e.g., connections, reverb rendering etc. In the 'network
+settings' you will find parameters related to the network connection.
 
 ![device settings](settings.png)
 
 #### Audio settings
 
-In the *input port* fields you may define where your microphone or
-instrument is connected. Typically you will have your microphone
-connected to `system:capture_1` and your instrument to
-`system:capture_2`. If you leave one of the fields empty, no
-connection is made and no signal is transmitted for that channel. If
-both fields are left empty, no signal is sent at all (see also section
-'network structure' below for information on the network load). To
-connect two inputs, but send only one channel, you may set input port
-1 to `system:capture_[12]` (or any other regular expression for port
+In the *input port* fields you may define to which sound card input
+your microphone or instrument is connected. Typically you will have
+your microphone connected to `system:capture_1` (the first hardware
+input) and your electric instrument to `system:capture_2` (the second
+hardware input). If you leave one of the fields empty, no connection
+is made and no signal is transmitted for that channel. If both fields
+are left empty, no signal is sent at all (see also section 'network
+structure' below for information on the network load). To connect two
+inputs, but send only one channel, you may set input port 1 to
+`system:capture_[12]` (or any other regular expression for port
 matching) and leave the second field empty.
 
 The *output ports* define the channels where your headphone is
@@ -137,11 +141,11 @@ server).
 
 ## Selecting a room
 
-The list of available rooms is listed below your device selector and
-settings. To enter a room, click 'enter'. If you would like to change
-the position in the virtual acoustic rendering, you may click on the
-name of a peer to swap the places. It may take up to 15 seconds until
-the changes made on the web portal will be applied in your device.
+The available rooms are listed below the device selector. To enter a
+room, click 'enter'. If you would like to change the position in the
+virtual acoustic rendering, you may click on the name of a peer to
+swap the places. It may take up to 15 seconds until the changes made
+on the web portal will be applied in your device.
 
 Only rooms open to the public, or rooms belonging to one of your
 groups will be displayed. If you own a room you may also change the
@@ -197,3 +201,13 @@ should be preferred.
 
 It is possible to have some devices in peer-to-peer mode and others in
 server mode within the same session.
+
+## Virtual acoustic scene
+
+Next to the optimised latency and audio bandwidth a main difference to
+network communication solutions such as Skype, jitsi or zoom is the
+spatial rendering of the sound: The sound of the ensemble is
+reproduced with virtual acoustics. You and the peers are virtually
+arranged in a circle with a diameter of 2.4 metres. This circle of
+musicians is in the middle of the room. Early and late reflections are
+simulated based on the room acoustic properties.
