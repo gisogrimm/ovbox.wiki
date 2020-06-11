@@ -149,6 +149,20 @@ room acoustic parameters or its name.
 
 ![enter a room](enterroom.png)
 
+## Open remote mixer
+
+The levels of your own instrument, of the others and of the reverb can
+be controlled in a remote mixer. This mixer is provided by your
+Raspberry Pi device. When your browser is in the same network as your
+device, you can open it by clicking on the 'open mixer' link.
+
+Please note that settings made in the remote mixer will be lost after
+any changes to the room selection, after altering the network or audio
+settings of your device or the device of your peers in the web portal,
+or after restart of your device.
+
+![remote mixer](mixerlink.png)
+
 ## Network structure
 
 In the ORLANDOviols consort box system, three main components are
