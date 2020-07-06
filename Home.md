@@ -55,6 +55,8 @@ need to ask the author or anyone from the ensemble ORLANDOviols to get
 a free account (this is a completely non-commercial system, without
 any warranty).
 
+Please note that currently it should be avoided to log into the same account simultaneously from two different browser windows when using multiple devices in the same user account!
+
 ### Connecting your device with your account
 
 If you start your device for the first time, it needs to be linked
