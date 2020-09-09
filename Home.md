@@ -8,7 +8,7 @@ This is the user manual of the ORLANDOviols consort box, or in short
 
 Before powering on the device you need to connect all components:
 
-1. Connect the network cable. Attach one end to the network socket of the Raspberry Pi, and the other end to a LAN socket of your router or another active LAN socket in your room.<br/>
+1. Connect the network cable. Attach one end to the network socket of the Raspberry Pi, and the other end to a LAN socket of your router or another active LAN socket in your room (see below for hints).<br/>
    ![network connection](con1.jpg)
 
 2. Connect the external sound card via USB cable. Any USB socket can
@@ -168,6 +168,28 @@ settings of your device or the device of your peers in the web portal,
 or after restart of your device.
 
 ![remote mixer](mixerlink.png)
+
+## Network quality
+
+The audio quality and latency between peers depends mostly on the
+quality of your internet. We highly recommend to connect your device
+directly to your router, or via ethernet technology only. This means
+no WiFi bridges or powerline ethernet! These technologies introduce a
+significantly higher amount of packet loss, jitter, and latency.
+
+As a rough guide here are additional delays and jitter caused by
+local network distribution methods (experienced by us, values may
+differ at your location):
+
+
+|                  | additional delay | additional jitter  |
+|------------------|------------------|--------------------|
+| switch           | < 1 ms           | < 1 ms             |
+|                  |                  |                    |
+| powerline eth.   | 5 ms             | 10-15 ms           |
+|                  |                  |                    |
+| WiFi             | 0-5 ms           | 10-30 ms           |
+
 
 ## Network structure
 
