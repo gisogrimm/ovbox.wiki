@@ -184,12 +184,9 @@ differ at your location):
 
 |                  | additional delay | additional jitter  |
 |------------------|------------------|--------------------|
-| switch           | < 1 ms           | < 1 ms             |
-|                  |                  |                    |
+| network switch   | < 1 ms           | < 1 ms             |
 | powerline eth.   | 5 ms             | 10-15 ms           |
-|                  |                  |                    |
 | WiFi             | 0-5 ms           | 10-30 ms           |
-
 
 ## Network structure
 
