@@ -50,10 +50,7 @@ a power button can be simply disconnected from the power outlet.
 ## Configuration of your device
 
 The device can be configured via the web portal
-[box.orlandoviols.com](http://box.orlandoviols.com). Currently you
-need to ask the author or anyone from the ensemble ORLANDOviols to get
-a free account (this is a completely non-commercial system, without
-any warranty).
+[box.orlandoviols.com](http://box.orlandoviols.com). You can register for a free account. Please note that this is a completely non-commercial system, without any warranty and liability.
 
 Please note that currently it should be avoided to log into the same account simultaneously from two different browser windows when using multiple devices in the same user account!
 
