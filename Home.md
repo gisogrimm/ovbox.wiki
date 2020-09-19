@@ -29,11 +29,7 @@ Before powering on the device you need to connect all components:
 
 ## Powering on and off
 
-Some USB powered sound cards do not startup properly when the phantom
-power is switched on while powering on. Therefore always switch off
-the phantom power before switching on the device. Also make sure that
-all connections are established - the software will not auto-detect the
-sound card when connected after starting the system.
+Some sound cards with USB power do not start properly if phantom power is turned on when the power is turned on. Always turn off phantom power before turning on the power. Also make sure that all cable connections are made before powering on - the ovbox software will not automatically detect the sound card if it is plugged in after the system starts. In addition, the network cable must be connected when the device is turned on.
 
 To switch on the device, simply connect it with the power outlet. It
 takes about one minute to boot and connect to the service. Once the
@@ -138,17 +134,17 @@ between *peer-to-peer* mode (direct connection between your device and
 your peers) and the *server* mode (connection via the room relay
 server).
 
+- If you hear dropouts but not your peers, you should increase the receiver jitter.
+
+- If all your colleagues hear dropouts from you but not from the others, then you should increase the transmitter jitter.
+
 ## Selecting a room
 
-The available rooms are listed below the device selector. To enter a
-room, click 'enter'. If you would like to change the position in the
-virtual acoustic rendering, you may click on the name of a peer to
-swap the places. It may take up to 15 seconds until the changes made
-on the web portal will be applied in your device.
+The available rooms are listed below the device selector. To enter a room, click on 'enter'. If you want to change your position in the virtual acoustic playback, you can click on the name of a peer to swap seats. It can take up to 15 seconds for the changes made on the web portal to be applied to your device.
 
-Only rooms open to the public, or rooms belonging to one of your
-groups will be displayed. If you own a room you may also change the
-room acoustic parameters or its name.
+Only publicly accessible rooms or rooms that belong to one of your groups will be displayed. If you own a room, you can also change the room acoustic parameters or the room name. Some rooms can be edited by everyone in the room.
+
+Unmanaged rooms are cleaned when all devices in this room are inactive for one hour.
 
 ![enter a room](enterroom.png)
 
