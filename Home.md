@@ -29,7 +29,13 @@ Before powering on the device you need to connect all components:
 
 ## Powering on and off
 
-Some sound cards with USB power do not start properly if phantom power is turned on when the power is turned on. Always turn off phantom power before turning on the power. Also make sure that all cable connections are made before powering on - the ovbox software will not automatically detect the sound card if it is plugged in after the system starts. In addition, the network cable must be connected when the device is turned on.
+Some sound cards with USB power do not start properly if phantom power
+is turned on when the power is turned on. Always turn off phantom
+power before turning on the power. Also make sure that all cable
+connections are made before powering on - the ovbox software will not
+automatically detect the sound card if it is plugged in after the
+system starts. In addition, the network cable must be connected when
+the device is turned on.
 
 To switch on the device, simply connect it with the power outlet. It
 takes about one minute to boot and connect to the service. Once the
@@ -46,9 +52,13 @@ a power button can be simply disconnected from the power outlet.
 ## Configuration of your device
 
 The device can be configured via the web portal
-[box.orlandoviols.com](http://box.orlandoviols.com). You can register for a free account. Please note that this is a completely non-commercial system, without any warranty and liability.
+[box.orlandoviols.com](http://box.orlandoviols.com). You can register
+for a free account. Please note that this is a completely
+non-commercial system, without any warranty and liability.
 
-Please note that currently it should be avoided to log into the same account simultaneously from two different browser windows when using multiple devices in the same user account!
+Please note that currently it should be avoided to log into the same
+account simultaneously from two different browser windows when using
+multiple devices in the same user account!
 
 ### Connecting your device with your account
 
@@ -78,12 +88,20 @@ the list of your devices.
 ### Device settings
 
 After selecting your device, you may change the device settings. In
-the device settings dialog you will find three sections: general
-settings - currently only the human-readable label of your
-device. This label will be visible to other users. In the 'audio
-settings' you can change all parameters related to the audio setup of
-your device, e.g., connections, reverb rendering etc. In the 'network
-settings' you will find parameters related to the network connection.
+the device settings dialog you will find five sections: **general
+settings** - the human-readable label of your device and the sound
+card control. The device label will be visible to other users. In the
+**audio settings** you can change all parameters related to the audio
+rendering of your device, e.g., connections, gains, reverb rendering
+etc. In the **network settings** you will find parameters related to
+the network connection. In the **device version** section the current
+version information of your device is shown, if known by the
+system. With recent versions it is also possible to start a firmware
+update from here. Finally, the **device ownership** can be controlled:
+The device can be assigned to another existing owner, and accidentally
+claimed devices can be returned by pressing 'not my device'.
+
+
 
 ![device settings](settings.png)
 
@@ -101,23 +119,21 @@ inputs, but send only one channel, you may set input port 1 to
 `system:capture_[12]` (or any other regular expression for port
 matching) and leave the second field empty.
 
-The *output ports* define the channels where your headphone is
-connected. Typically these are `system:playback_1` and
-`system:playback_2`.
+The *playback gain* field controls the volume of your sound at the
+others and yourself - changing this value is equivalent to changing
+the input gain of your amplifier.
 
-The *distance* field is only used if you transmit two channels. This
-is the distance in meters between your two channels in the virtual
-acoustic scene.
+The *master gain* field controls the output volume, and affects only
+your own device. It corresponds to turning the knob of the headphone
+volume.
+
+Please note that in general these values should be used only to
+fine-tune the volume settings - always try to control the input and
+output volume using your hardware knobs first.
 
 The *ego monitor gain* field controls the level of your own channels
-in your own mix. This value does not affect the mix of the others.
-
-The *render reverb* checkbox controls rendering of reverberation in
-the virtual acoustic scene. The reverb settings will be taken from the
-room you entered.
-
-In *raw mode* no virtual acoustic simulation is used at all. Instead
-the signals are directly passed to the output ports.
+in your own mix. This value does not affect the mix of the others. The
+'ego monitor' can also be completely deactivated.
 
 #### Network settings
 
@@ -140,11 +156,19 @@ server).
 
 ## Selecting a room
 
-The available rooms are listed below the device selector. To enter a room, click on 'enter'. If you want to change your position in the virtual acoustic playback, you can click on the name of a peer to swap seats. It can take up to 15 seconds for the changes made on the web portal to be applied to your device.
+The available rooms are listed below the device selector. To enter a
+room, click on 'enter'. If you want to change your position in the
+virtual acoustic playback, you can click on the name of a peer to swap
+seats. It can take up to 15 seconds for the changes made on the web
+portal to be applied to your device.
 
-Only publicly accessible rooms or rooms that belong to one of your groups will be displayed. If you own a room, you can also change the room acoustic parameters or the room name. Some rooms can be edited by everyone in the room.
+Only publicly accessible rooms or rooms that belong to one of your
+groups will be displayed. If you own a room, you can also change the
+room acoustic parameters or the room name. Some rooms can be edited by
+everyone in the room.
 
-Unmanaged rooms are cleaned when all devices in this room are inactive for one hour.
+Unmanaged rooms are cleaned when all devices in this room are inactive
+for one hour.
 
 ![enter a room](enterroom.png)
 
