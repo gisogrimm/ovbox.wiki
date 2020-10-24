@@ -2,7 +2,7 @@
 
 This is the user manual of the ORLANDOviols consort box, or in short
 'ovbox'. For installation instructions, see
-[INSTALL.md](https://github.com/gisogrimm/ovbox/blob/master/INSTALL.md).
+[Installation on the Wiki pages](https://github.com/gisogrimm/ovbox/wiki/Installation).
 
 ## Connecting the box
 
