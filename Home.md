@@ -249,3 +249,8 @@ reproduced with virtual acoustics. You and the peers are virtually
 arranged in a circle with a diameter of 2.4 metres. This circle of
 musicians is in the middle of the room. Early and late reflections are
 simulated based on the room acoustic properties.
+
+
+----
+
+Documentation and images [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

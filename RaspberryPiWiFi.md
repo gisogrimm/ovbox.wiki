@@ -41,3 +41,8 @@ the device to your account.
 
 To disable WiFi, simply remove all content from the file
 `ofclient-wifi.txt`.
+
+
+----
+
+Documentation and images [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

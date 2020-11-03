@@ -46,3 +46,8 @@ reconnections:
 
 <a name="1">[1]</a> Seems to be unstable on Raspberry Pi, and with
 short buffers also on Desktop PCs.
+
+
+----
+
+Documentation and images [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
