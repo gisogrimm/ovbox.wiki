@@ -12,8 +12,7 @@ will need an account on the configuration frontend
 ## Option 1: Download pre-configured raspios image
 
 Download the modified installer image from
-[https://box.orlandoviols.com/2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.zip](https://box.orlandoviols.com/2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.zip)
-and unpack it.
+[https://box.orlandoviols.com/2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.zip](https://box.orlandoviols.com/2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.zip).
 
 The md5sums of the packed and unpacked files are:
 ````
