@@ -34,8 +34,7 @@ Before booting your Raspberry Pi, please make sure that
 - it is connected to the internet with a cable
 - a class compliant USB sound card is connected
 - headphones are connected to the USB sound card
-- the new SD card is inserted
-- all HDMI cables are disconnected
+- the new SD card is inserted properly
 
 Now you can power on the Raspberry Pi. After approximately 5 minutes,
 you should hear an announcement in the headphones, and you can proceed
