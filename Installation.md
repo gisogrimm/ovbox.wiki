@@ -7,16 +7,18 @@ welcome!
 To use the ovbox hardware or ov-client desktop application after
 successful installation (e.g., for connecting with other users), you
 will need an account on the configuration frontend
-[https://box.orlandoviols.com/](https://box.orlandoviols.com/).
+[https://box.orlandoviols.com/](https://box.orlandoviols.com/). We
+recommend to create an account before device installation.
 
 ## Option 1: Download pre-configured raspios image
+
+This is the recommended way of installing the ovbox.
 
 Download the modified installer image from
 [https://box.orlandoviols.com/2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.zip](https://box.orlandoviols.com/2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.zip).
 
-The md5sums of the packed and unpacked files are:
+The md5sum of the packed file is:
 ````
-3cfae32b88b5d4753fc5bf46d5dd3ab9  2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.img
 22ee5cc2caa6147f26a38fb7822f1698  2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.zip
 ````
 
@@ -24,7 +26,7 @@ Now with the Raspberry Pi imager (install from
 [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)),
 choose the image file by clicking "CHOOSE OS" and "Use custom". Select
 the file
-`2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.img`. Select
+`2020-08-20-raspios-buster-armhf-lite-ovclientinstaller.zip`. Select
 the SD card and write to the card.
 
 Before booting your Raspberry Pi, please make sure that
@@ -40,8 +42,15 @@ you should hear an announcement in the headphones, and you can proceed
 with the registration of the device
 [wiki](https://github.com/gisogrimm/ovbox/wiki#configuration-of-your-device).
 
+Please claim your device as soon as possible, to avoid that others
+claim your device accidentally.
+
 
 ## Option 2: Install with installer script
+
+We recommend using the installer image (option 1). However, if you
+would like to install manually or troubleshoot individual steps, you
+may install with the installer script.
 
 ### Download and install raspbian
 
@@ -204,10 +213,9 @@ brew services start jack
 
 Afterwards just run the 'ov-client':
 ````
-cd bin
-./ov-client
+./start_ov-client.sh
 ````
-
+This wrapper script sets up the library path and starts ov-client.
 
 ----
 
