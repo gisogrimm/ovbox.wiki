@@ -85,6 +85,10 @@ dialog.
 Once the device is connected with your account, you will find it in
 the list of your devices.
 
+Please note that devices can be claimed only in the first 10 minutes
+after starting. You can re-activate this phase by disconnecting your
+client for at least 30 seconds and restarting it.
+
 ### Device settings
 
 After selecting your device, you may change the device settings. In
