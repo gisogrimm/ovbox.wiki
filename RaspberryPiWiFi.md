@@ -14,6 +14,8 @@ The use of WiFi on the Raspberry Pi based ovbox is only working since
 version ovclient-0.4.58-c2d74fa. Please check your device version in
 the Device Settings section of the configuration web portal.
 
+Please also note that the file format has changed since version 0.4.84.
+
 ## Add credentials to the SD card
 
 The SSID and password of your WiFi must be stored in a file on the SD
@@ -22,12 +24,13 @@ supply, wait a few seconds and remove the SD card from the card slot.
 
 Now insert your SD card into the SD card reader of your PC. Please
 locate the file `ovclient-wifi.txt` on the SD card and open it with a
-text editor. The first word in the file should be the SSID, the second
+text editor. The first line in the file should be the SSID, the second line
 the password, e.g.,
 
 
 ````
-mywifissid abcdef123456
+mywifissid
+abcdef123456
 ````
 
 Now remove the SD card from your PC and put it back into your
