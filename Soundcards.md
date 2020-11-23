@@ -10,7 +10,7 @@ reconnections:
 |                                    | period size | delay       | delay   |
 |------------------------------------|-------------|-------------|---------|
 |                                    |             |             |         |
-| Fovusrite Scarlett Solo 3rd gen    | 96          | 429 samples | 8.9 ms  |
+| Focusrite Scarlett Solo 3rd gen    | 96          | 429 samples | 8.9 ms  |
 |                                    | 48          | 238 samples | 5.0 ms  |
 |                                    | 24          | 136 samples | 2.8 ms  |
 |                                    | 12          | 94 samples  | 2.0 ms  |
