@@ -255,6 +255,8 @@ cd ov-client
 
 Finally, proceed with claiming your device in the web frontend.
 
+For the display of the web mixer, also the package `node-js` is required.
+
 
 ### Fedora
 
@@ -288,6 +290,8 @@ cd ov-client
 ````
 
 Finally, proceed with claiming your device in the web frontend.
+
+For the display of the web mixer, also the package `node-js` is required.
 
 
 ----
