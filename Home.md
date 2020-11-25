@@ -75,18 +75,18 @@ several reasons. First check that your device is properly connected to
 the internet, and that your router allows outgoing network connections
 (http). You might need to reboot your device, and to reload the web
 portal page. If all this does not show your device, it might have been
-claimed by another user. In that case you can contact the portal
-administrator or any ensemble member. Please provide the MAC address
-of your device if possible (you may find that information in the
-settings of your router). If you accidentally claimed a device which
-is not yours please click 'not my device' in the device settings
-dialog.
+claimed by another user. In that case you can try to claim it manually
+using the form in the user profile, based on the MAC address of your
+device. You may find that information in the settings of your
+router. If you accidentally claimed a device which is not yours please
+click 'not my device' in the device settings dialog, so it can be
+claimed by the real owner.
 
 Once the device is connected with your account, you will find it in
 the list of your devices.
 
 Please note that devices can be claimed only in the first 10 minutes
-after starting. You can re-activate this phase by disconnecting your
+after starting. You can re-activate this phase by powering off your
 client for at least 30 seconds and restarting it.
 
 ### Device settings
