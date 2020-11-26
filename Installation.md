@@ -32,7 +32,7 @@ the SD card and write to the card.
 Before booting your Raspberry Pi, please make sure that
 
 - it is connected to the internet with a cable
-- a class compliant USB sound card is connected
+- a class compliant USB sound card is connected (Class compliant devices use the operating system built-in drivers. To find out if your USB audio interface is class compliant, you can - in most cases - visit the manufacturer's web page or start a google search. If the device connects automatically and it is not needed to install special drivers, it is probably class compliant.)
 - headphones are connected to the USB sound card
 - the new SD card is inserted properly
 
