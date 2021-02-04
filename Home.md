@@ -156,7 +156,7 @@ server).
 
 - If you hear dropouts but not your peers, you should increase the receiver jitter.
 
-- If all your colleagues hear dropouts from you but not from the others, then you should increase the transmitter jitter.
+- If all your colleagues hear dropouts from you but not from the others, then you should increase the sender jitter.
 
 ## Selecting a room
 
