@@ -182,9 +182,10 @@ operating systems is planned as part of the digital stage project.
 ### Compile
 
 If you plan to install the 'ov-client' application system on a macOS system, 
-it is not recommended to use the installer described above.
+it is not possible to use the installer described above.
 
-Instead install the required dependencies via brew and compile the 'ov-client':
+Instead install the required dependencies via brew and compile the
+'ov-client' from sources:
 
 Install [brew](https://brew.sh/index_de) first:
 
@@ -194,13 +195,20 @@ Install [brew](https://brew.sh/index_de) first:
 
 Then install all dependencies:
 ````
-brew install pkgconfig libxml2 glibmm libxml++ jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate
+brew install pkgconfig libxml2 glibmm libxml++ jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils cmake
 ````
 
-Afterwards checkout this project and compile it:
+Afterwards checkout this project (for MacOS currently the development branch is needed):
+````
+git clone https://github.com/gisogrimm/ov-client
+cd ov-client
+git checkout development
+git submodule update
+````
+Now compile it:
 ````
 cd ov-client
-make
+./build_osx.sh
 ````
 
 ### Run
