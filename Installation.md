@@ -198,6 +198,11 @@ Then install all dependencies:
 brew install pkgconfig libxml2 glibmm libxml++ jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils cmake
 ````
 
+For access to the web mixer you also need `node-js`:
+````
+brew install node
+````
+
 Afterwards checkout this project (for MacOS currently the development branch is needed):
 ````
 git clone https://github.com/gisogrimm/ov-client
