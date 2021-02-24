@@ -15,18 +15,18 @@ recommend to create an account before device installation.
 This is the recommended way of installing the ovbox.
 
 Download the modified installer image from
-[https://box.orlandoviols.com/2020-12-02-raspios-buster-armhf-lite-ovclientinstaller.zip](https://box.orlandoviols.com/2020-12-02-raspios-buster-armhf-lite-ovclientinstaller.zip).
+[https://box.orlandoviols.com/2021-01-11-raspios-buster-armhf-lite-ovclientinstaller.zip](https://box.orlandoviols.com/2021-01-11-raspios-buster-armhf-lite-ovclientinstaller.zip).
 
 The md5sum of the packed file is:
 ````
-285be98f18c65853010640d43ad67dff 2020-12-02-raspios-buster-armhf-lite-ovclientinstaller.zip
+bbc7a129f577382aeeaff89f3dffb2a7 2021-01-11-raspios-buster-armhf-lite-ovclientinstaller.zip
 ````
 
 Now with the Raspberry Pi imager (install from
 [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)),
 choose the image file by clicking "CHOOSE OS" and "Use custom". Select
 the file
-`2020-12-02-raspios-buster-armhf-lite-ovclientinstaller.zip`. Select
+`2021-01-11-raspios-buster-armhf-lite-ovclientinstaller.zip`. Select
 the SD card and write to the card.
 
 Before booting your Raspberry Pi, please make sure that
