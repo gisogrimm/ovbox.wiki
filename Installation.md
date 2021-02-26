@@ -29,6 +29,8 @@ the file
 `2021-01-11-raspios-buster-armhf-lite-ovclientinstaller.zip`. Select
 the SD card and write to the card.
 
+![raspberry pi imager](imager_custom.png)
+
 Before booting your Raspberry Pi, please make sure that
 
 - it is connected to the internet with a cable
