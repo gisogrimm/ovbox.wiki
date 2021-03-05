@@ -55,8 +55,3 @@ mit dem Account ist nur nach der ersten Installation nötig.
 
 Für weitere Installationsmöglichkeiten siehe [Englische
 Seiten](https://github.com/gisogrimm/ovbox/wiki/Installation#option-2-install-with-installer-script).
-
-
-----
-
-Documentation and images [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
