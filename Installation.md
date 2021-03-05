@@ -129,7 +129,7 @@ sudo raspi-config nonint enable_overlayfs
 sudo shutdown -r now
 ````
 
-## Installation on an Ubuntu LTS desktop PC
+## Installation on an Ubuntu LTS and RaspiOS desktop PC
 
 If you plan to install the 'ov-client' application system on a x86 64
 bit Ubuntu LTS system (other debian based systems may also work), it
