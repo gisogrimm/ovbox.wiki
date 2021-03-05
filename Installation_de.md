@@ -49,9 +49,9 @@ neues Gerät sollte in der Webseite box.orlandoviols.com angezeigt
 werden. Jetzt kannst du das Gerät mit deinem Account verinden:
 [wiki](https://github.com/gisogrimm/ovbox/wiki/Home_de#konfiguration-der-ovbox).
 
-Verbinde dein Gerät so schnell wie möglich, damit es nicht
-versehentlich von anderen beansprucht wird. Die Verbindung mit dem
-Account ist nur nach der ersten Installation nötig.
+Verbinde dein Gerät so schnell wie möglich mit deinem Account, damit
+es nicht versehentlich von anderen beansprucht wird. Die Verbindung
+mit dem Account ist nur nach der ersten Installation nötig.
 
 Für weitere Installationsmöglichkeiten siehe [Englische
 Seiten](https://github.com/gisogrimm/ovbox/wiki/Installation#option-2-install-with-installer-script).
