@@ -9,24 +9,24 @@ Bevor du das Gerät einschaltest, musst du alle Komponenten
 anschließen:
 
 1. Schließe das Netzwerkkabel an. Verbinde ein Ende mit der
-   Netzwerkbuchse des Raspberry Pis und das andere Ende mit einer
-   LAN-Buchse deines Routers, oder mit einer anderen aktiven
+   Netzwerkbuchse des Raspberry Pi, das andere Ende mit einer
+   LAN-Buchse deines Routers oder mit einer anderen aktiven
    LAN-Buchse in deiner Nähe (Hinweise siehe unten).<br/>
    ![Netzwerkanschluss](con1.jpg)
 
-2. Schließen Sie die externe Soundkarte per USB-Kabel an. Es kann jede USB-Buchse
+2. Schließe die externe Soundkarte per USB-Kabel an. Es kann jede USB-Buchse
    verwendet werden.<br/>
    ![USB-Anschluss](con2.jpg)
 
-3. Verbinden Sie ein Mikrofon mit dem Mikrofoneingang Ihrer Soundkarte.<br/>
+3. Verbinde ein Mikrofon mit dem Mikrofoneingang deiner Soundkarte.<br/>
    ![XLR-Anschluss](con3.jpg)
 
-4. Wenn Sie zusätzlich einen elektrischen Ausgang des Instruments verwenden (z.B.,
-   E-Gambe, Bass oder Gitarre), können Sie diesen mit dem zweiten
+4. Wenn du zusätzlich einen elektrischen Ausgang des Instruments verwendest (z. B.
+   E-Gambe, Bass oder Gitarre), kannst du diesen mit dem zweiten
    Eingang verbinden.<br/>
    ![instrumenteneingang](con4.jpg)
 
-5. Schließen Sie den Kopfhörer an.<br/>
+5. Schließe den Kopfhörer an.<br/>
    ![Kopfhörer](con5.jpg)
 
 
@@ -34,7 +34,7 @@ anschließen:
 
 Einige Soundkarten mit USB-Stromversorgung starten nicht richtig, wenn
 die Phantomspeisung eingeschaltet ist, während der Raspberry Pi
-startet. Schalte deswegen immer die Phantom Spannung aus, bevor du das
+startet. Schalte deswegen immer die Phantomspannung aus, bevor du das
 Gerät einschaltest. Stelle außerdem sicher, dass alle
 Kabelverbindungen vor dem Einschalten hergestellt sind - die
 ovbox-Software erkennt die Soundkarte nicht automatisch, wenn sie erst
@@ -42,7 +42,7 @@ nach dem Systemstart eingesteckt wird. Außerdem muss das Netzwerkkabel
 angeschlossen sein, wenn das Gerät eingeschaltet wird.
 
 Um das Gerät einzuschalten, schließe einfach das Steckernetzteil des
-Raspberry Pis an die Steckdose an. Es dauert etwa eine Minute, bis die
+Raspberry Pi an die Steckdose an. Es dauert etwa eine Minute, bis die
 ovbox gestartet und eine Verbindung zum ovbox-Dienst hergestellt
 ist. Sobald die Soundkarte aktiviert ist (die Kontrollleuchte der
 Soundkarte leuchtet) kannst Du die Phantomspeisung einschalten.
@@ -61,58 +61,58 @@ handelt, ohne jegliche Garantie und Haftung.
 
 ### Connecting your device with your account
 
-Wenn Sie Ihr Gerät zum ersten Mal starten, muss es mit Ihrem Konto
-verknüpft werden. Loggen Sie sich dazu in das Webportal ein. Kurz nach
-Einschalten Ihres Geräts sollte es als ein nicht beanspruchtes Gerät
-('unclaimed device') aufgeführt sein.Sie können auf die Geräte-ID
+Wenn du dein Gerät zum ersten Mal startest, muss es mit deinem Konto
+verknüpft werden. Logge dich dazu in das Webportal ein. Kurz nach
+Einschalten deines Geräts sollte es als ein nicht beanspruchtes Gerät
+('unclaimed device') aufgeführt sein. Du kannst auf die Geräte-ID
 (MAC-Adresse) klicken, um das Gerät für sich zu beanspruchen.
 
 ![Gerät beanspruchen](unclaimed.png)
 
-Wenn Ihr Gerät nicht als nicht beanspruchtes Gerät angezeigt wird,
-kann dies folgende Gründe haben mehrere Gründe haben. Prüfen Sie
-zunächst, ob Ihr Gerät richtig mit dem Internet verbunden ist und dass
-Ihr Router ausgehende Netzwerkverbindungen zulässt
-(http). Möglicherweise müssen Sie Ihr Gerät neu starten und die
-Webportalseite neu laden. Wenn Ihr Gerät immer noch nicht angezeigt
-wird, wurde es möglicherweise von einem anderen von einem anderen
-Benutzer beansprucht. In diesem Fall können Sie versuchen, es manuell
-zu beanspruchen. Benutzen Sie dazu das Formular im Benutzerprofil. Sie
-benötigen die MAC-Adresse Ihres Geräts Geräts. Diese Information
-finden Sie möglicherweise in den Einstellungen Ihres Routers. Wenn Sie
-versehentlich ein Gerät beansprucht haben, das Ihnen nicht gehört,
-klicken Sie bitte klicken Sie bitte im Geräteeinstellungsdialog auf
-"not my device", damit es vom vom tatsächlichen Besitzer beansprucht
+Wenn dein Gerät nicht als nicht-beanspruchtes Gerät angezeigt wird,
+kann dies mehrere Gründe haben. Prüfe zunächst, ob dein
+Gerät richtig mit dem Internet verbunden ist und dass
+dein Router ausgehende Netzwerkverbindungen zulässt
+(http). Möglicherweise musst du dein Gerät neu starten und die
+Webportalseite neu laden. Wenn dein Gerät immer noch nicht angezeigt
+wird, wurde es möglicherweise von einem anderen
+Benutzer beansprucht. In diesem Fall kannst du versuchen, es manuell
+zu beanspruchen. Benutze dazu das Formular im Benutzerprofil. Du
+benötigst die MAC-Adresse deines Gerätes. Diese Information
+findest du möglicherweise in den Einstellungen deines Routers. Wenn du
+versehentlich ein Gerät beansprucht hast, das dir nicht gehört,
+klicke bitte im Geräteeinstellungsdialog auf
+"not my device", damit es vom tatsächlichen Besitzer beansprucht
 werden kann.
 
-Sobald das Gerät mit Ihrem Konto verbunden ist, finden Sie es in der
-der Liste Ihrer Geräte.
+Sobald das Gerät mit deinem Konto verbunden ist, findest du es in der
+Liste deiner Geräte.
 
-Bitte beachten Sie, dass Geräte nur in den ersten 10 Minuten nach dem
-Start beansprucht werden können. Sie können diese Phase reaktivieren,
-indem Sie Ihren Client für mindestens 30 Sekunden ausschalten und neu
-starten.
+Bitte beachte, dass Geräte nur in den ersten 10 Minuten nach dem
+Start beansprucht werden können. Du kannst diese Phase reaktivieren,
+indem du deinen Client für mindestens 30 Sekunden ausschaltest und neu
+startest.
 
 ### Device settings
 
 
-Nachdem Sie Ihr Gerät ausgewählt haben, können Sie die
+Nachdem du dein Gerät ausgewählt hast, kannst du die
 Geräteeinstellungen ändern. Unter dem Dialog "device settings"
-finden Sie fünf Abschnitte:
+findest du fünf Abschnitte:
 
-**general settings** - die menschenlesbare Bezeichnung Ihres Geräts
+**general settings** - die menschenlesbare Bezeichnung deines Geräts
 und die Soundkarten-Einstellungen. Die Gerätebezeichnung ist für
 andere Benutzer sichtbar.
 
-In den **audio settings** können Sie alle Parameter ändern, die mit
+In den **audio settings** kannst du alle Parameter ändern, die mit
 der Audio-Aufnahme und Wiedergabe zusammenhängen, z. B. Anschlüsse,
 Verstärkung, Raumklang usw.
 
-In den **network settings** finden Sie Parameter, die sich auf die
-beziehen Netzwerkverbindung.
+In den **network settings** findest du Parameter, die sich auf die 
+Netzwerkverbindung beziehen.
 
 Im Bereich **device version** werden die aktuellen
-Versionsinformationen Ihres Geräts angezeigt. Von hier aus kann ein
+Versionsinformationen deines Geräts angezeigt. Von hier aus kann ein
 Firmware-Update gestartet werden, wenn eine neuere Version verfügbar
 ist.
 
@@ -155,40 +155,40 @@ in your own mix. This value does not affect the mix of the others. The
 
 #### Netzwerkeinstellungen
 
-Hier können Sie die Pufferlänge einstellen, mit der Ihr
+Hier kannst du die Pufferlänge einstellen, mit der dein
 Netzwerk-Jitter kompensiert wird. Die Verzögerung im Feld
-*sender jitter* ist der Wert, der beim Empfang Ihres Signals zum
+*sender jitter* ist der Wert, der beim Empfang deines Signals zum
 Puffer aller anderen Teilnehmer addiert wird. Die Verzögerung im Feld
-*receiver jitter* wird zu Ihrem Puffer addiert. Beide Werte werden in
+*receiver jitter* wird zu deinem Puffer addiert. Beide Werte werden in
 Millisekunden angegeben. Die Gesamtverzögerung setzt sich zusammen aus
 der Netzwerkverzögerung (die Hälfte der Ping-Latenz), der
-Gesamtpufferlänge (Summe aus Ihrem Empfänger-Jitter und dem
+Gesamtpufferlänge (Summe aus deinem Empfänger-Jitter und dem
 Sender-Jitter der Peers) und der Hardware-Verzögerung der Soundkarten
-(die Hälfte Ihrer Roundtrip-Verzögerung und die Hälfte der
-Roundtrip-Verzögerung Ihrer Peers). Das Kontrollkästchen
+(die Hälfte deiner Roundtrip-Verzögerung und die Hälfte der
+Roundtrip-Verzögerung deiner Peers). Das Kontrollkästchen
 *Peer-to-Peer*-Modus schaltet zwischen dem *Peer-to-Peer*-Modus
-(direkte Verbindung zwischen Ihrem Gerät und Ihren Peers) und dem
+(direkte Verbindung zwischen deinem Gerät und deinen Peers) und dem
 *Server*-Modus (Verbindung über den Raumrelais-Server) um.
 
-- Wenn Sie Aussetzer hören, Ihre Kollegen aber nicht, sollten Sie den
+- Wenn du Aussetzer hörst, deine Kollegen aber nicht, solltest du den
   Empfänger-Jitter erhöhen.
 
-- Wenn alle Ihre Kollegen Aussetzer von Ihnen hören, aber nicht von
-  den anderen, dann sollten Sie den Sender-Jitter erhöhen.
+- Wenn alle deine Kollegen Aussetzer von dir hören, aber nicht von
+  den anderen, dann solltest du den Sender-Jitter erhöhen.
 
 
 ## Einen Raum auswählen
 
 Die verfügbaren Räume werden unterhalb des Geräteauswahlschalters
-aufgelistet. Um einen Raum zu betreten, klicken Sie auf 'enter'. Wenn
-Sie Ihre Position in der virtuellen akustischen Wiedergabe ändern
-möchten, können Sie auf den Namen eines Teilnehmers klicken, um ihn zu
+aufgelistet. Um einen Raum zu betreten, klicke auf 'enter'. Wenn
+du deine Position in der virtuellen akustischen Wiedergabe ändern
+möchtest, kannst du auf den Namen eines Teilnehmers klicken, um ihn zu
 tauschen. Es kann bis zu 15 Sekunden dauern, bis die im Webportal
-vorgenommenen Änderungen auf Ihrem Gerät übernommen werden.
+vorgenommenen Änderungen auf deinem Gerät übernommen werden.
 
 Es werden nur öffentlich zugängliche Räume oder Räume, die zu einer
-Ihrer Gruppen gehören, angezeigt. Wenn Sie Eigentümer eines Raums
-sind, können Sie auch die akustischen Parameter des Raums oder den
+deiner Gruppen gehören, angezeigt. Wenn du Eigentümer eines Raums
+bist, kannst du auch die akustischen Parameter des Raums oder den
 Raumnamen ändern. Einige Räume können von allen Benutzern des Raums
 bearbeitet werden.
 
@@ -201,14 +201,14 @@ Raum eine Stunde lang inaktiv sind.
 
 Die Pegel des eigenen Instruments, der anderen Instrumente und des
 Nachhalls können in einem Remote-Mixer gesteuert werden. Dieser Mixer wird
-von Ihrem Raspberry Pi-Gerät bereitgestellt. Wenn sich Ihr Browser im
-gleichen Netzwerk wie Ihr Gerät befindet, können Sie ihn durch Klicken
+von deinem Raspberry-Pi-Gerät bereitgestellt. Wenn sich dein Browser im
+gleichen Netzwerk wie dein Gerät befindet, kannst du ihn durch Klicken
 auf den Link "Open mixer" öffnen.
 
-Bitte beachten Sie, dass die im Remote-Mixer vorgenommenen
+Bitte beachte, dass die im Remote-Mixer vorgenommenen
 Einstellungen nach einer Änderung der Raumauswahl, nach einer Änderung
-der Netzwerk- oder Audioeinstellungen Ihres Gerätes oder des Gerätes
-Ihrer Peers im Webportal oder nach einem Neustart Ihres Gerätes
+der Netzwerk- oder Audioeinstellungen deines Gerätes oder des Gerätes
+deiner Peers im Webportal oder nach einem Neustart deines Gerätes
 verloren gehen.
 
 Neben einem Mixer steht auf der Seite auch ein Aufnahmegerät zur
@@ -220,15 +220,15 @@ heruntergeladen werden, da sie beim Ausschalten verloren gehen.
 ## Network quality
 
 Die Audioqualität und die Latenzzeit zwischen den Peers hängt
-hauptsächlich von der Qualität Ihres Internets ab. Wir empfehlen
-dringend, Ihr Gerät direkt an Ihren Router anzuschließen, oder nur
+hauptsächlich von der Qualität deines Internets ab. Wir empfehlen
+dringend, dein Gerät direkt an deinen Router anzuschließen, oder nur
 über Ethernet-Technologie. WiFi-Bridges oder Powerline-Ethernet sollte
-vermieden werde! Diese Technologien führen zu deutlich häufigeren
+vermieden werden! Diese Technologien führen zu deutlich häufigeren
 Paketverlusten, mehr Jitter und Latenzzeiten.
 
 Als grober Anhaltspunkt sind hier Verzögerungen und Jitter, die durch
 lokale Netzwerkverteilungsmethoden verursacht werden angeben (von uns
-gemessen, Werte können an Ihrem Standort abweichen):
+gemessen, Werte können an deinem Standort abweichen):
 
 
 |                  | additional delay | additional jitter  |
@@ -240,19 +240,19 @@ gemessen, Werte können an Ihrem Standort abweichen):
 ## Network structure
 
 Am ORLANDOviols Consort-Box-System sind drei Hauptkomponenten
-beteiligt: Die Box (Ihr Gerät und das Ihrer Gesprächspartner), das
+beteiligt: Die Box (dein Gerät und die deiner Gesprächspartner), das
 Webportal zur Konfiguration und Raumbuchung und der
 Raumrelais-Server. Die Audioverbindung wird zwischen dem
-Raumrelais-Server und Ihrem Gerät abgewickelt.
+Raumrelais-Server und deinem Gerät abgewickelt.
 
 Im *Peer-to-Peer*-Modus wird der Raumrelais-Server zur Ermittlung der
 IP-Adressen und Portnummern der Peers und zum Aufbau der
-Peer-to-Peer-Verbindung (Mesh-Struktur) verwendet. Ihr Gerät sendet
-Ihr(e) Audiosignal(e) an alle Peers. Wenn Sie zum Beispiel mit vier
-Musikern spielen, sendet Ihr Gerät vier Kopien Ihres Signals. Dies
-entspricht etwa 1 MBit/s pro Kanal und Peer, d. h., wenn Sie zwei
-Kanäle an drei Peers senden, benötigen Sie eine Upload-Rate von
-mindestens 6 MBit/s. Sie erhalten auch ein Signal von jedem Peer -
+Peer-to-Peer-Verbindung (Mesh-Struktur) verwendet. Dein Gerät sendet
+dein(e) Audiosignal(e) an alle Peers. Wenn du zum Beispiel mit vier
+Musikern spielst, sendet dein Gerät vier Kopien deines Signals. Dies
+entspricht etwa 1 MBit/s pro Kanal und Peer, d. h., wenn du zwei
+Kanäle an drei Peers sendest, benötigst du eine Upload-Rate von
+mindestens 6 MBit/s. Du erhältst auch ein Signal von jedem Peer -
 wenn zwei Peers einen Kanal senden und ein weiterer Peer zwei Kanäle
 sendet, würde dies eine Downstream-Bandbreite von etwa 4 MBit/s
 ergeben.
@@ -261,10 +261,10 @@ Im *Server*-Modus wird der gesamte Audioverkehr über den Server
 gesendet. Auf der Empfängerseite ist die Menge des Verkehrs die
 gleiche (nur dass der gesamte Verkehr vom Server und nicht von den
 Peers direkt empfangen wird). Allerdings erstellt nun der Server die
-Kopien für die Peers, und Ihr Gerät sendet nur eine Kopie, was in der
+Kopien für die Peers, und dein Gerät sendet nur eine Kopie, was in der
 gleichen Situation wie oben zu 2 MBit/s Upload-Anforderungen führen
 würde. Die Verzögerung könnte jedoch größer sein, da die Ping-Zeit von
-Ihrem Gerät zum Server und vom Server zum Peer addiert werden
+deinem Gerät zum Server und vom Server zum Peer addiert werden
 muss. Außerdem kann der Peer einen zusätzlichen Jitter einführen, der
 eine größere Puffergröße erfordert. Daher sollte normalerweise der
 Peer-to-Peer-Modus bevorzugt werden.
@@ -277,7 +277,7 @@ Server-Modus innerhalb derselben Sitzung zu betreiben.
 Neben der optimierten Latenz und Audiobandbreite ist ein wesentlicher
 Unterschied zu Netzwerkkommunikationslösungen wie Skype, jitsi oder
 zoom die räumliche Wiedergabe des Klangs: Der Klang des Ensembles wird
-mit virtueller Akustik wiedergegeben. Sie und die Mitspieler sind
+mit virtueller Akustik wiedergegeben. Du und die Mitspieler sind
 virtuell in einem Kreis mit einem Durchmesser von 2,4 Metern
 angeordnet. Dieser Kreis von Musikern befindet sich in der Mitte des
 Raumes. Frühe und späte Reflexionen werden aufgrund der
