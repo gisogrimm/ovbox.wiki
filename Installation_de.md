@@ -32,21 +32,21 @@ wird dann das System auf die SD-Karte geschrieben.
 
 ![raspberry pi imager](imager_custom.png)
 
-Nehme nun die SD-Karte aus dem Kartenleser und stecke sie in den Raspberry Pi.
+Nimm nun die SD-Karte aus dem Kartenleser und stecke sie in den Raspberry Pi.
 
-Vor dem Einschalten des Raspberry Pis stelle bitte sicher, dass
+Vor dem Einschalten des Raspberry Pi stelle bitte sicher, dass
 
-- er über ein Kabel mit dem internet verbunden ist
+- er über ein Kabel mit dem Internet verbunden ist;
 - eine "class compliant" USB-Soundkarte angeschlossen ist (Class
   compliant Geräte können mit dem Standard-Treiber für USB-Soundkarten
-  betrieben werden und brauchen keine speziellen Treiber.)
-- Kopfhörer an der Soundkarte angeschlossen sind
-- die neue SD-Karte richtig eingesteckt ist
+  betrieben werden und brauchen keine speziellen Treiber);
+- Kopfhörer an der Soundkarte angeschlossen sind;
+- die neue SD-Karte richtig eingesteckt ist.
 
 Jetzt kann der Raspberry Pi eingeschaltet werden. Nach etwa 5-10
 Minuten sollte eine Ansage über die Kopfhörer hörbar sein, und ein
 neues Gerät sollte in der Webseite box.orlandoviols.com angezeigt
-werden. Jetzt kannst du das Gerät mit deinem Account verinden:
+werden. Jetzt kannst du das Gerät mit deinem Account verbinden:
 [wiki](https://github.com/gisogrimm/ovbox/wiki/Home_de#konfiguration-der-ovbox).
 
 Verbinde dein Gerät so schnell wie möglich mit deinem Account, damit
