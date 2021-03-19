@@ -10,6 +10,12 @@ will need an account on the configuration frontend
 [https://box.orlandoviols.com/](https://box.orlandoviols.com/). We
 recommend to create an account before device installation.
 
+Unfortunately we experienced problems with the installation process
+(invalid SSL certificates after first boot). If your installation
+hangs, you might need to reboot the system as a workaround. We are
+trying to fix this problem as soon as possible.
+
+
 ## Option 1: Download pre-configured raspios image
 
 This is the recommended way of installing the ovbox.
