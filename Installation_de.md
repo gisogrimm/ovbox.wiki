@@ -6,10 +6,10 @@ einen Zugang zur Webseite
 besten legst du einen Account vor der Installation an, damit es später
 einfacher ist, das Gerät mit dem Account zu verbinden.
 
-Aktuell gibt es leider Schwierigkeiten bei der Installation (invalide
-SSL-Zertifikate beim ersten Boot), die dazu führen können, dass eine
-Installation nicht durchläuft. Wenn dieses Problem auftritt, dann
-bitte einfach das Gerät neu starten. Wir arbeiten an einer Lösung.
+März 2021: Aktuell gibt es leider Schwierigkeiten bei der Installation
+(invalide SSL-Zertifikate beim ersten Boot), die dazu führen können,
+dass eine Installation nicht durchläuft. Wenn dieses Problem auftritt,
+dann bitte einfach das Gerät neu starten. Wir arbeiten an einer Lösung.
 
 
 ## Option 1: Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
@@ -49,10 +49,13 @@ Vor dem Einschalten des Raspberry Pi stelle bitte sicher, dass
 - Kopfhörer an der Soundkarte angeschlossen sind;
 - die neue SD-Karte richtig eingesteckt ist.
 
-Jetzt kann der Raspberry Pi eingeschaltet werden. Nach etwa 5-10
-Minuten sollte eine Ansage über die Kopfhörer hörbar sein, und ein
-neues Gerät sollte in der Webseite box.orlandoviols.com angezeigt
-werden. Jetzt kannst du das Gerät mit deinem Account verbinden:
+Jetzt kann der Raspberry Pi eingeschaltet werden. Bei diesem ersten Mal
+wird einiges aus dem Netz nachinstalliert, dabei sollte man nicht
+unterbrechen, da die SD-Karte Schaden nehmen kann.
+Nach etwa 5-10, in manchen Fällen auch bis zu 30 Minuten sollte dann
+eine Ansage über die Kopfhörer hörbar sein, und ein neues Gerät sollte
+in der Webseite box.orlandoviols.com angezeigt werden. Jetzt kannst du
+das Gerät mit deinem Account verbinden:
 [wiki](https://github.com/gisogrimm/ovbox/wiki/Home_de#konfiguration-der-ovbox).
 
 Verbinde dein Gerät so schnell wie möglich mit deinem Account, damit
