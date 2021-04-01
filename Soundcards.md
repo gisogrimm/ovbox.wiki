@@ -44,12 +44,16 @@ reconnections:
 |                                    |             |             |         |
 
 
+Also the HiFi Berry ADC+ Pro (and probably other HiFi Berry devices as
+well) can be used if after installation the instructions documented
+[here](https://www.hifiberry.com/docs/software/configuring-linux-3-18-x/)
+are followed.
+
 <a name="1">[1]</a> Also supports 32 kHz which is very useful in case
 of low upstream bandwidth.
 
 <a name="2">[2]</a> Seems to be unstable on Raspberry Pi, and with
 short buffers also on Desktop PCs.
-
 
 ----
 
