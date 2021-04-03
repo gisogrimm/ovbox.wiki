@@ -49,9 +49,10 @@ Before booting your Raspberry Pi, please make sure that
 - headphones are connected to the USB sound card
 - the new SD card is inserted properly
 
-Now you can power on the Raspberry Pi. After approximately 5 minutes,
-you should hear an announcement in the headphones, and you can proceed
-with the registration of the device
+Now you can power on the Raspberry Pi. After approximately 5-10
+minutes (sometimes it may take up to 30 minutes; 1.5 GByte of data
+need to be downloaded), you should hear an announcement in the
+headphones, and you can proceed with the registration of the device
 [wiki](https://github.com/gisogrimm/ovbox/wiki#configuration-of-your-device).
 
 Please claim your device as soon as possible, to avoid that others
