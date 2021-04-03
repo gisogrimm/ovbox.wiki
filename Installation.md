@@ -21,18 +21,18 @@ trying to fix this problem as soon as possible.
 This is the recommended way of installing the ovbox.
 
 Download the modified installer image from
-[https://box.orlandoviols.com/2021-01-11-raspios-buster-armhf-lite-ovclientinstaller2.zip](https://box.orlandoviols.com/2021-01-11-raspios-buster-armhf-lite-ovclientinstaller2.zip).
+[https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip](https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip).
 
 The md5sum of the packed file is:
 ````
-f25a71f454ff349da1ef9b99fe08fb9d 2021-01-11-raspios-buster-armhf-lite-ovclientinstaller2.zip
+ef59936aabcffb5b1e578c118ec92e13  2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip
 ````
 
 Now with the Raspberry Pi imager (install from
 [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)),
 choose the image file by clicking "CHOOSE OS" and "Use custom". Select
 the file
-`2021-01-11-raspios-buster-armhf-lite-ovclientinstaller2.zip`. Select
+`2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip`. Select
 the SD card and write to the card.
 
 ![raspberry pi imager](imager_custom.png)
