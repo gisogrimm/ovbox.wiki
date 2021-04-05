@@ -246,6 +246,10 @@ This wrapper script sets up the library path and starts ov-client.
 
 ## Compiling from sources on Linux
 
+For compilation instructions on Fedora, Debian and Archlinux please
+see Docker files on github:
+[[https://github.com/gisogrimm/ov-client/tree/development/docker]]
+
 ### Archlinux
 
 First, install the dependencies for compilation:
