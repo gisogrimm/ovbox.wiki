@@ -35,7 +35,8 @@ auf "CHOOSE OS" und dann "Use custom" (ganz unten in der Liste)
 klickst. Wähle das vorher heruntergeladene
 `2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip`
 aus. Anschließend muss die SD-Karte ausgewählt werden. Mit "write"
-wird dann das System auf die SD-Karte geschrieben.
+wird dann das System auf die SD-Karte geschrieben. Bitte warte, bis
+der Schreibvorgang und die Überprüfung abgeschlossen sind.
 
 ![raspberry pi imager](imager_custom.png)
 
