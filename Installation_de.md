@@ -6,14 +6,8 @@ einen Zugang zur Webseite
 besten legst du einen Account vor der Installation an, damit es später
 einfacher ist, das Gerät mit dem Account zu verbinden.
 
-März 2021: Aktuell gibt es leider Schwierigkeiten bei der Installation
-(invalide SSL-Zertifikate beim ersten Boot), die dazu führen können,
-dass eine Installation nicht durchläuft. Wenn dieses Problem auftritt,
-dann bitte einfach das Gerät neu starten. Mit der unten verlinkten
-neuesten Version sollte dieses Problem behoben sein.
 
-
-## Option 1: Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
+## Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
 
 Dies ist der einfachste Weg, eine ovbox zu installieren. Du brauchst
 dazu einen Computer (egal ob Windows-PC, Apple oder Linux-Computer),
