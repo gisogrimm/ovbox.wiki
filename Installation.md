@@ -21,7 +21,7 @@ trying to fix this problem as soon as possible.
 This is the recommended way of installing the ovbox.
 
 Download the modified installer image from
-[https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip](https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip).
+[https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip](https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip) (442 MB).
 
 The md5sum of the packed file is:
 ````

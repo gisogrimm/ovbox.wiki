@@ -17,7 +17,7 @@ USB-Soundkarte). Auf dem Computer musst du den Raspberry Pi imager
 oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 
 Lade das ovbox Installations-System auf den Computer:
-[https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip](https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip).
+[https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip](https://box.orlandoviols.com/2021-03-04-raspios-buster-armhf-lite-ovinstaller.zip) (442 MB).
 
 Um die Integrität zu prüfen kann die md5sum berechnet werden, sie sollte diese sein:
 ````
