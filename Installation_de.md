@@ -19,7 +19,12 @@ oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 Lade das ovbox Installations-System auf den Computer:
 [https://box.orlandoviols.com/2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip](https://box.orlandoviols.com/2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip) (444 MB).
 
-Um die Integrität zu prüfen kann die md5sum berechnet werden, sie sollte diese sein:
+Wenn du sichergehen möchtest, dass der Download richtig funktioniert
+hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
+md5sum berechnen - öffne die Kommandozeile, und gebe unter Linux oder
+MacOS `md5sum <datei>` ein, oder unter Windows 
+`CertUtil -hashfile <datei> MD5`.  `<datei>` ist der vollständige Pfad zur
+heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 ````
 b247843bf0d181bf36e9f3f815925367  2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip
 ````
