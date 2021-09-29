@@ -195,6 +195,21 @@ bearbeitet werden.
 Nicht verwaltete Räume werden "'gereinigt", wenn alle Geräte in diesem
 Raum eine Stunde lang inaktiv sind.
 
+Die Räume werden auf gemieteten Servern gehostet. Je nach der
+Reaktionsfähigkeit der Server werden die Räume mit einem, zwei oder
+drei Sternen bewertet. Die Reaktionsfähigkeit ist nur relevant, wenn
+ein oder mehrere Nutzer/innen in einer Sitzung den Peer-to-Peer-Modus
+nicht nutzen können (siehe oben).
+
+★☆☆ am besten für den Peer-to-Peer-Modus
+
+★★☆ kann in beiden Modi verwendet werden, Drop-Outs können auftreten
+
+★★★ Server mit hoher Qualität
+
+Hochwertige (dedizierte) Server sind in der Miete sehr teuer, daher
+bieten wir den Zugang derzeit nur für Spender des ovbox-Systems an.
+
 ![enter a room](enterroom.png)
 
 ## Open remote mixer

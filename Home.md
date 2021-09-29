@@ -174,6 +174,20 @@ everyone in the room.
 Unmanaged rooms are cleaned when all devices in this room are inactive
 for one hour.
 
+The rooms are hosted on relay servers. Depending on the responsiveness
+of the servers, the rooms are rated with one, two or three
+stars. Responsiveness is only relevant if one or more users in a
+session are unable to use peer-to-peer mode (see above).
+
+★☆☆ best for peer-to-peer mode
+
+★★☆ can be used in both modes, drop-outs may occur
+
+★★★ high quality server
+
+High-quality (dedicated) servers are very expensive to rent, thus we
+currently offer access only to donors of the ovbox system.
+
 ![enter a room](enterroom.png)
 
 ## Open remote mixer
