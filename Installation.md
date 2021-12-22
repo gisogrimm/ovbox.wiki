@@ -217,11 +217,10 @@ Afterwards checkout this project (for MacOS currently the development branch is 
 git clone https://github.com/gisogrimm/ov-client
 cd ov-client
 git checkout development
-git submodule update
+git submodule update --init --recursive
 ````
 Now compile it:
 ````
-cd ov-client
 ./build_osx.sh
 ````
 
@@ -239,7 +238,7 @@ brew services start jack
 
 Afterwards just run the 'ov-client':
 ````
-./start_ov-client.sh
+./start_ov-client.sh -z ./build/zita/
 ````
 This wrapper script sets up the library path and starts ov-client.
 
