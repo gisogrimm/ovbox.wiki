@@ -59,7 +59,7 @@ werden. Dort kannst du dich für ein Konto registrieren. Bitte beachte,
 dass es sich hierbei um ein komplett nicht-kommerzielles System
 handelt, ohne jegliche Garantie und Haftung.
 
-### Connecting your device with your account
+### Das Gerät mit einem Account verbinden
 
 Wenn du dein Gerät zum ersten Mal startest, muss es mit deinem Konto
 verknüpft werden. Logge dich dazu in das Webportal ein. Kurz nach
