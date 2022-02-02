@@ -188,7 +188,7 @@ operating systems is planned as part of the digital stage project.
 
 ## Installation on macOS
 
-### Compile
+### Compile yourself
 
 If you plan to install the 'ov-client' application system on a macOS
 system, it is not possible to use the installer described above,
@@ -201,7 +201,7 @@ installation of precompiled version below for a solution).
 Instead install the required dependencies via brew and compile the
 'ov-client' from sources:
 
-Install [brew](https://brew.sh/index_de) first:
+Install [brew](https://brew.sh/) first:
 
 ````
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)" 
@@ -239,8 +239,12 @@ double-clicking
 To start, navigate to the folder `ov-client` and double-click on the
 file `ovbox`.
 
-Please install the jack audio server via `brew` or from
-[jackaudio](https://jackaudio.org/downloads/).
+Please install the jack audio server and node-js via `brew` or from
+[jackaudio](https://jackaudio.org/downloads/):
+
+````
+brew install jack node
+````
 
 
 ### Run
