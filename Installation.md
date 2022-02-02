@@ -190,8 +190,13 @@ operating systems is planned as part of the digital stage project.
 
 ### Compile
 
-If you plan to install the 'ov-client' application system on a macOS system, 
-it is not possible to use the installer described above.
+If you plan to install the 'ov-client' application system on a macOS
+system, it is not possible to use the installer described above,
+however, it is possible to compile your own binary.
+
+Due to a bug in the jackd audio server on arm64 (M1) architecture on
+macOS 12.1 Monterey this combination will currently not work (see
+installation of precompiled version below for a solution).
 
 Instead install the required dependencies via brew and compile the
 'ov-client' from sources:
@@ -204,7 +209,7 @@ Install [brew](https://brew.sh/index_de) first:
 
 Then install all dependencies:
 ````
-brew install pkgconfig libxml2 glibmm libxml++ jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils cmake
+brew install pkgconfig glibmm jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils libsoundio xerces-c cmake
 ````
 
 For access to the web mixer you also need `node-js`:
@@ -216,32 +221,34 @@ Afterwards checkout this project (for MacOS currently the development branch is 
 ````
 git clone https://github.com/gisogrimm/ov-client
 cd ov-client
-git checkout development
 git submodule update --init --recursive
 ````
 Now compile it:
 ````
-./build_osx.sh
+make
 ````
+
+### Install pre-compiled version
+
+Starting with version 0.13, a preliminary precompiled application is
+available from
+[github](https://github.com/gisogrimm/ov-client/releases). To install,
+download the `ov-client_X.Y.Z-*_Darwin_x86_64.tgz`, unpack it by
+double-clicking
+
+To start, navigate to the folder `ov-client` and double-click on the
+file `ovbox`.
+
+Please install the jack audio server via `brew` or from
+[jackaudio](https://jackaudio.org/downloads/).
+
 
 ### Run
 
-Before running 'ov-client' on macOS, start the jack audio server first:
+To start the self-compiled version, type
 ````
-brew start jack
+./start_ovbox.sh
 ````
-
-Alternatively start the jack audio server on each login automatically:
-````
-brew services start jack
-````
-
-Afterwards just run the 'ov-client':
-````
-./start_ov-client.sh -z ./build/zita/
-````
-This wrapper script sets up the library path and starts ov-client.
-
 
 ## Compiling from sources on Linux
 
