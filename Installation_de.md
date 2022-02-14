@@ -64,5 +64,30 @@ Verbinde dein Gerät so schnell wie möglich mit deinem Account, damit
 es nicht versehentlich von anderen beansprucht wird. Die Verbindung
 mit dem Account ist nur nach der ersten Installation nötig.
 
+## Installation auf MacOS
+
+Um die ovbox unter macOS zu betreiben, werden einige zusätzliche Tools
+benötigt. Diese können über Homebrew, einen Paketmanager für macOS,
+installiert werden. Um sie zu installieren, öffne zunächst ein
+Terminal (gehe dazu in den Launcher und gib "terminal" in das Suchfeld
+ein). Kopiere dann diese Zeile in das Terminal, gefolgt von der
+Eingabetaste:
+
+````
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/gisogrimm/ov-client/development/packaging/Darwin/install_dependencies.sh)"
+````
+
+Du wirst aufgefordert, dein Anmeldekennwort einzugeben (nicht die
+Apple ID). Außerdem musst du die Installation eventuell durch
+mehrmaliges Eintippen bestätigen. Dieser Vorgang wird ein paar Minuten
+dauern.
+
+Gehe jetzt zu
+[github](https://github.com/gisogrimm/ov-client/releases) und lade die
+neueste Version von `ovbox_X.Y.Z-*_Darwin_x86_64.tgz` herunter. Sobald
+du sie heruntergeladen hast, entpacke sie mit einem Doppelklick.
+
+Du kannst *ovbox* starten, indem du auf das ovbox-Symbol klickst.
+
 Für weitere Installationsmöglichkeiten siehe [Englische
 Seiten](https://github.com/gisogrimm/ovbox/wiki/Installation#option-2-install-with-installer-script).
