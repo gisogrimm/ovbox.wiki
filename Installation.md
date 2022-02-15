@@ -10,13 +10,7 @@ will need an account on the configuration frontend
 [https://box.orlandoviols.com/](https://box.orlandoviols.com/). We
 recommend to create an account before device installation.
 
-Unfortunately we experienced problems with the installation process
-(invalid SSL certificates after first boot). If your installation
-hangs, you might need to reboot the system as a workaround. We are
-trying to fix this problem as soon as possible.
-
-
-## Option 1: Download pre-configured raspios image
+## Download pre-configured raspios image
 
 This is the recommended way of installing the ovbox.
 
@@ -111,17 +105,29 @@ operating systems is planned as part of the digital stage project.
 
 ## Installation on macOS
 
-To run the ovbox under macOS, some additional tools are needed. These can be installed via homebrew, a package manager for macOS. To install them, first open a terminal (to do this, go to the launcher and enter "terminal" in the search field). Then copy this line into the terminal, followed by the Enter key:
+To run the ovbox under macOS, some additional tools are needed. These can be installed via homebrew, a package manager for macOS. To install them, first open a terminal (to do this, go to the launcher and enter "terminal" in the search field).
+
+![search for terminal](macosterm.png)
+
+Then copy this line into the terminal, followed by the Enter key:
 
 ````
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/gisogrimm/ov-client/development/packaging/Darwin/install_dependencies.sh)" 
 ````
 
-You will be prompted to enter your login password (not the Apple ID). Also, you may have to confirm the installation by typing it several times. This process will take a few minutes.
+It should look similar to this:
 
-Now go to [github](https://github.com/gisogrimm/ov-client/releases) and download the latest version of `ovbox_X.Y.Z-*_Darwin_x86_64.tgz`. Once downloaded, doubleclick to unpack.
+![enter installation command](macosinstdep.png)
+
+You might be prompted to enter your login password (not the Apple ID). Also, you may have to confirm the installation by typing it several times. This process will take a few minutes.
+
+Now go to the [ov-client release page on github](https://github.com/gisogrimm/ov-client/releases) and download the latest version of `ovbox_X.Y.Z-*_Darwin_x86_64.tgz`. Once downloaded, doubleclick to unpack.
+
+![unpack downloaded file](macosdownloads.png)
 
 You can start *ovbox* by clicking on the ovbox icon.
+
+![start ovbox](macosovbox.png)
 
 
 ### Compile yourself
