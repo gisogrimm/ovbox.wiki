@@ -61,22 +61,22 @@ is not recommended to use the installer described above.
 
 In Ubuntu 20.04:
 
-    wget -qO- https://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de focal universe'
 
 In Ubuntu 18.04:
 
-    wget -qO- https://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de bionic universe'
 
 In Ubuntu 16.04:
 
-    wget -qO- https://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de xenial universe'
 
 In Debian Buster on ARM (Raspberry Pi):
 
-    wget -qO- https://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     (echo "";echo "deb [arch=armhf] http://apt.hoertech.de bionic universe")|sudo tee -a /etc/apt/sources.list
 
 
