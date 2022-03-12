@@ -67,7 +67,7 @@ es nicht versehentlich von anderen beansprucht wird. Die Verbindung
 mit dem Account ist nur nach der ersten Installation nötig.
 
 
-## Installation on an Ubuntu LTS and RaspiOS desktop PC
+## Installation auf Ubuntu Linux
 
 Es gibt die "ovbox" auch für LTS-Systeme (andere Debian-basierte Systeme können auch funktionieren). Öffne ein Terminal und gebe folgende Befehle ein:
 
