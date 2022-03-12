@@ -6,7 +6,7 @@ einen Zugang zur Webseite
 besten legst du einen Account vor der Installation an, damit es später
 einfacher ist, das Gerät mit dem Account zu verbinden.
 
-Die ovbox gibt es als [hardware Lösung](https://github.com/gisogrimm/ovbox/wiki/Installation_de#vorkonfiguriertes-installations-system-f%C3%BCr-den-raspberry-pi-herunterladen) oder als Desktop-Anwendung für [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-macos) und [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-macos).
+Die ovbox gibt es als [hardware Lösung](https://github.com/gisogrimm/ovbox/wiki/Installation_de#vorkonfiguriertes-installations-system-f%C3%BCr-den-raspberry-pi-herunterladen) oder als Desktop-Anwendung für [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-ubuntu-linux) und [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-macos).
 
 
 ## Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
