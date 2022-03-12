@@ -6,6 +6,8 @@ einen Zugang zur Webseite
 besten legst du einen Account vor der Installation an, damit es später
 einfacher ist, das Gerät mit dem Account zu verbinden.
 
+Die ovbox gibt es als [hardware Lösung](https://github.com/gisogrimm/ovbox/wiki/Installation_de#vorkonfiguriertes-installations-system-f%C3%BCr-den-raspberry-pi-herunterladen) oder als Desktop-Anwendung für [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-macos) und [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-macos).
+
 
 ## Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
 
@@ -63,6 +65,47 @@ deinem Account verbinden:
 Verbinde dein Gerät so schnell wie möglich mit deinem Account, damit
 es nicht versehentlich von anderen beansprucht wird. Die Verbindung
 mit dem Account ist nur nach der ersten Installation nötig.
+
+
+## Installation on an Ubuntu LTS and RaspiOS desktop PC
+
+Es gibt die "ovbox" auch für LTS-Systeme (andere Debian-basierte Systeme können auch funktionieren). Öffne ein Terminal und gebe folgende Befehle ein:
+
+Ubuntu 20.04:
+
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
+    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de focal universe'
+
+Ubuntu 18.04:
+
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
+    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de bionic universe'
+
+Ubuntu 16.04:
+
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
+    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de xenial universe'
+
+Debian Buster on ARM (Raspberry Pi):
+
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
+    (echo "";echo "deb [arch=armhf] http://apt.hoertech.de bionic universe")|sudo tee -a /etc/apt/sources.list
+
+
+Dann für alle Systeme:
+
+````
+sudo apt update
+sudo apt install --assume-yes ov-client-gui
+````
+
+Du findest die ovbox-Anwendung im Anwendungsmenü "Sound & Video". Um die ovbox manuell zu starten, öffne ein Terminal und schreibe:
+
+````
+ovbox
+````
+
+Du kannst die jack-Ports jetzt mit deiner bevorzugten Audiosoftware verwenden. Bitte beachte, dass die Ports nach der Konfiguration deines Systems über das Webinterface oder einer deiner Gegenstellen verschwinden und wieder auftauchen können. Um dauerhafte Port-Verbindungen zu gewährleisten, kannst du das Feld "extra ports Ports" in den "Experteneinstellungen" des Dialogs "Device settings" verwenden.
 
 ## Installation auf MacOS
 

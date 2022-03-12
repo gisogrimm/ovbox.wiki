@@ -10,6 +10,8 @@ will need an account on the configuration frontend
 [https://box.orlandoviols.com/](https://box.orlandoviols.com/). We
 recommend to create an account before device installation.
 
+The ovbox exists as [hardware solution](https://github.com/gisogrimm/ovbox/wiki/Installation#download-pre-configured-raspios-image) or as desktop application for [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-an-ubuntu-lts-and-raspios-desktop-pc) and [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-macos).
+
 ## Download pre-configured raspios image
 
 This is the recommended way of installing the ovbox.
@@ -84,13 +86,13 @@ Then install the ov-client and all dependendies with
 
 ````
 sudo apt update
-sudo apt install --assume-yes ov-client
+sudo apt install --assume-yes ov-client-gui
 ````
 
-To start the system, open a terminal and type:
+You will find the ovbox application in the "Sound & Video" application menu. To start the ovbox manually, open a terminal and type:
 
 ````
-ov-client
+ovbox
 ````
 
 You may now use the jack ports with your preferred audio
@@ -98,10 +100,6 @@ software. Please note that ports may disappear and re-appear after
 remote configuration of your system or any of your peers. To ensure
 persistent port connections you may use the 'extra ports' field in the
 'expert settings' of the 'device settings' dialog.
-
-A graphical desktop client and installer for all commonly used
-operating systems is planned as part of the digital stage project.
-
 
 ## Installation on macOS
 
@@ -119,7 +117,7 @@ It should look similar to this:
 
 ![enter installation command](macosinstdep.png)
 
-You might be prompted to enter your login password (not the Apple ID). Also, you may have to confirm the installation by typing it several times. This process will take a few minutes.
+You might be prompted to enter your login password (not the Apple ID). Also, you may have to confirm the installation several times. This process will take a few minutes.
 
 Now go to the [ov-client release page on github](https://github.com/gisogrimm/ov-client/releases) and download the latest version of `ovbox_X.Y.Z-*_Darwin_x86_64.tgz`. Once downloaded, doubleclick to unpack.
 
