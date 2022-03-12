@@ -1,5 +1,7 @@
 # Installation instructions
 
+ [deutsche Version](https://github.com/gisogrimm/ovbox/wiki/Installation_de)
+
 The installation instructions are probably incomplete, however, they may
 give a rough idea of the steps involved. Any comments and improvements are
 welcome!

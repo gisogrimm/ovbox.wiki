@@ -1,5 +1,7 @@
 # Installationsanleitung
 
+[english version](https://github.com/gisogrimm/ovbox/wiki/Installation)
+
 Um die ovbox (oder den ov-client für Linux) zu nutzen, brauchst du
 einen Zugang zur Webseite
 [https://box.orlandoviols.com/](https://box.orlandoviols.com/). Am
