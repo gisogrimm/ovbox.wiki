@@ -146,6 +146,8 @@ Du kannst *ovbox* starten, indem du auf das ovbox-Symbol klickst.
 
 ![start ovbox](macosovbox.png)
 
+Bitte bedenke, dass die Gerätekennung unterschiedlich ist, je nachdem du im WLAN bist oder ein Netzwerkkabel verwendest.
+
 
 Für weitere Installationsmöglichkeiten siehe [Englische
 Seiten](https://github.com/gisogrimm/ovbox/wiki/Installation#option-2-install-with-installer-script).

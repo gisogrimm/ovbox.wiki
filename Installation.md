@@ -129,6 +129,7 @@ You can start *ovbox* by clicking on the ovbox icon.
 
 ![start ovbox](macosovbox.png)
 
+Please keep in mind that the device identifier is different depending on whether you are on Wi-Fi or using a network cable.
 
 ### Compile yourself
 
