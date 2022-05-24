@@ -138,8 +138,8 @@ system, it is not possible to use the installer described above,
 however, it is possible to compile your own binary.
 
 Due to a bug in the jackd audio server on arm64 (M1) architecture on
-macOS 12.1 Monterey this combination will currently not work (see
-installation of precompiled version below for a solution).
+macOS 12.1 Monterey this combination may not work - see installation
+of precompiled version below for a solution.
 
 Instead install the required dependencies via brew and compile the
 'ov-client' from sources:
@@ -170,6 +170,18 @@ Now compile it:
 ````
 make
 ````
+
+To start the binaries, some environment variables need to be set in a
+way that the plugins will be found. This is handled by the scripts
+````
+./start_ov-client.sh
+````
+for the command line version, and 
+````
+./start_ovbox.sh
+````
+for the GUI version.
+
 
 ## Compiling from sources on Linux
 
