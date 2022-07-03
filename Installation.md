@@ -160,7 +160,7 @@ For access to the web mixer you also need `node-js`:
 brew install node
 ````
 
-Afterwards checkout this project (for MacOS currently the development branch is needed):
+Afterwards checkout this project:
 ````
 git clone https://github.com/gisogrimm/ov-client
 cd ov-client
@@ -181,6 +181,14 @@ for the command line version, and
 ./start_ovbox.sh
 ````
 for the GUI version.
+
+Alternatively, you make create an application bundle with
+
+````
+make packaging
+````
+
+The compressed bundle can be found in the directory `packaging/Darwin/`.
 
 
 ## Compiling from sources on Linux
