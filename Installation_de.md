@@ -148,6 +148,10 @@ Du kannst *ovbox* starten, indem du auf das ovbox-Symbol klickst.
 
 Bitte bedenke, dass die Gerätekennung unterschiedlich ist, je nachdem du im WLAN bist oder ein Netzwerkkabel verwendest.
 
+### Aktualisierung
+
+Um die ovbox unter macOS zu aktualisieren, reicht es in der Regel aus, die neueste veröffentlichte Version von Github herunterzuladen und zu entpacken.
+
 
 Für weitere Installationsmöglichkeiten siehe [Englische
 Seiten](https://github.com/gisogrimm/ovbox/wiki/Installation#option-2-install-with-installer-script).

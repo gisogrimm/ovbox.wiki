@@ -131,6 +131,10 @@ You can start *ovbox* by clicking on the ovbox icon.
 
 Please keep in mind that the device identifier is different depending on whether you are on Wi-Fi or using a network cable.
 
+### Update
+
+To update ovbox under macOS, it is usually sufficient to download the latest published version from Github and unzip it.
+
 ### Compile yourself
 
 If you plan to install the 'ov-client' application system on a macOS
