@@ -125,7 +125,7 @@ Now go to the [ov-client release page on github](https://github.com/gisogrimm/ov
 
 ![unpack downloaded file](macosdownloads.png)
 
-You can start *ovbox* by clicking on the ovbox icon.
+You can start *ovbox* by clicking on the ovbox icon. Depending on your security settings you might need to press the command key when starting it for the first time.
 
 ![start ovbox](macosovbox.png)
 

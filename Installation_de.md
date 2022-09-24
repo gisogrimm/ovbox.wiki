@@ -142,7 +142,7 @@ du sie heruntergeladen hast, entpacke sie mit einem Doppelklick.
 
 ![unpack downloaded file](macosdownloads.png)
 
-Du kannst *ovbox* starten, indem du auf das ovbox-Symbol klickst.
+Du kannst *ovbox* starten, indem du auf das ovbox-Symbol klickst. Beim ersten Start kann es nötig sein, die CMD-Taste zu drücken, um das Starten von der heruntergeladenen App zu ermöglichen.
 
 ![start ovbox](macosovbox.png)
 
