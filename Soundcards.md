@@ -15,6 +15,13 @@ reconnections:
 |                                    | 24          | 136 samples | 2.8 ms  |
 |                                    | 12          | 94 samples  | 2.0 ms  |
 |                                    |             |             |         |
+| Audient EVO16                      | 96          | 284 samples | 5.9 ms  |
+|                                    | 64          | 196 samples | 4.1 ms  |
+|                                    | 48          | 164 samples | 3.4 ms  |
+|                                    | 32          | 120 samples | 2.5 ms  |
+|                                    | 24          | 104 samples | 2.2 ms  |
+|                                    | 16          | 82 samples  | 1.7 ms  |
+|                                    |             |             |         |
 | TASCAM US-2x2                      | 96          | 518 samples | 10.8 ms |
 |                                    | 48          | 316 samples | 6.7 ms  |
 |                                    | 24          | 210 samples | 4.4 ms  |
