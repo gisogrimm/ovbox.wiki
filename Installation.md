@@ -63,6 +63,12 @@ If you plan to install the 'ov-client' application system on a x86 64
 bit Ubuntu LTS system (other debian based systems may also work), it
 is not recommended to use the installer described above.
 
+In Ubuntu 22.04 (jammy jellyfish):
+
+    sudo apt install software-properties-common
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo tee /etc/apt/trusted.gpg.d/openmha-packaging.asc
+    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de jammy universe'
+
 In Ubuntu 20.04:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
@@ -72,11 +78,6 @@ In Ubuntu 18.04:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de bionic universe'
-
-In Ubuntu 16.04:
-
-    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
-    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de xenial universe'
 
 In Debian Buster on ARM (Raspberry Pi):
 
