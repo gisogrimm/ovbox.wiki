@@ -106,23 +106,16 @@ persistent port connections you may use the 'extra ports' field in the
 
 ## Installation on macOS
 
-To run the ovbox under macOS, some additional tools are needed. These can be installed via homebrew, a package manager for macOS. To install them, first open a terminal (to do this, go to the launcher and enter "terminal" in the search field).
+The ovbox was tested under macOS 12 (monterey) and macOS 13 (ventura). Earlier versions of macOS will probably not work.
 
-![search for terminal](macosterm.png)
+To run the ovbox under macOS, some additional tools are needed. The most important one is the audio backend *jack audio connection kit*. This can be installed from [jackaudio.org](https://jackaudio.org/). Navigate to the downloads section and install the latest universal installer. The other dependency is node-js, required for the local web mixer. This can be installed from [nodejs.org](https://nodejs.org/). To install node-js, download the macOS installer and execute it.
 
-Then copy this line into the terminal, followed by the Enter key:
+Alternatively, these tools can be installed via brew if you are familiar with the homebrew system:
+```
+brew install jack node
+```
 
-````
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/gisogrimm/ov-client/development/packaging/Darwin/install_dependencies.sh)" 
-````
-
-It should look similar to this:
-
-![enter installation command](macosinstdep.png)
-
-You might be prompted to enter your login password (not the Apple ID). Also, you may have to confirm the installation several times. This process will take a few minutes.
-
-Now go to the [ov-client release page on github](https://github.com/gisogrimm/ov-client/releases) and download the latest version of `ovbox_X.Y.Z-*_Darwin_x86_64.tgz`. Once downloaded, doubleclick to unpack.
+Once you have installed the dependencies, please go to the [ov-client release page on github](https://github.com/gisogrimm/ov-client/releases) and download the latest version of `ovbox_X.Y.Z-*_Darwin_x86_64.tgz`. Once downloaded, doubleclick to unpack.
 
 ![unpack downloaded file](macosdownloads.png)
 
@@ -134,19 +127,11 @@ Please keep in mind that the device identifier is different depending on whether
 
 ### Update
 
-To update ovbox under macOS, it is usually sufficient to download the latest published version from Github and unzip it.
+To update ovbox under macOS, it is usually sufficient to download the latest published version from Github and unpack it.
 
 ### Compile yourself
 
-If you plan to install the 'ov-client' application system on a macOS
-system, it is not possible to use the installer described above,
-however, it is possible to compile your own binary.
-
-Due to a bug in the jackd audio server on arm64 (M1) architecture on
-macOS 12.1 Monterey this combination may not work - see installation
-of precompiled version below for a solution.
-
-Instead install the required dependencies via brew and compile the
+Install the required dependencies via brew and compile the
 'ov-client' from sources:
 
 Install [brew](https://brew.sh/) first:

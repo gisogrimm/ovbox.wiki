@@ -111,34 +111,16 @@ Du kannst die jack-Ports jetzt mit deiner bevorzugten Audiosoftware verwenden. B
 
 ## Installation auf MacOS
 
-Um die ovbox unter macOS zu betreiben, werden einige zusätzliche Tools
-benötigt. Diese können über Homebrew, einen Paketmanager für macOS,
-installiert werden. Um sie zu installieren, öffne zunächst ein
-Terminal (gehe dazu in den Launcher und gib "terminal" in das Suchfeld
-ein). 
+Die ovbox wurde unter macOS 12 (monterey) und macOS 13 (ventura) getestet. Frühere Versionen von macOS werden wahrscheinlich nicht funktionieren.
 
-![search for terminal](macosterm.png)
+Um die ovbox unter macOS zu betreiben, werden einige zusätzliche Tools benötigt. Das wichtigste davon ist das Audio-Backend *jack audio connection kit*. Dieses kann von [jackaudio.org](https://jackaudio.org/) installiert werden. Navigiere zum Abschnitt Downloads und installiere den neuesten Universal Installer. Die andere Abhängigkeit ist node-js, die für den lokalen Webmixer benötigt wird. Diese kann von [nodejs.org](https://nodejs.org/) installiert werden. Um node-js zu installieren, lade das macOS-Installationsprogramm herunter und führe es aus.
 
-Kopiere dann diese Zeile in das Terminal, gefolgt von der
-Eingabetaste:
+Alternativ können diese Tools auch über brew installiert werden, wenn du mit dem Homebrew-System vertraut bist:
+```
+brew install jack node
+```
 
-````
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/gisogrimm/ov-client/development/packaging/Darwin/install_dependencies.sh)"
-````
-
-Es sollte etwa so aussehen:
-
-![enter installation command](macosinstdep.png)
-
-Du wirst möglicherweise aufgefordert, dein Anmeldekennwort einzugeben
-(nicht die Apple ID). Außerdem musst du die Installation eventuell
-durch mehrmaliges Eintippen bestätigen. Dieser Vorgang wird ein paar
-Minuten dauern.
-
-Gehe jetzt zur
-[ov-client release Seite auf github](https://github.com/gisogrimm/ov-client/releases) und lade die
-neueste Version von `ovbox_X.Y.Z-*_Darwin_x86_64.tgz` herunter. Sobald
-du sie heruntergeladen hast, entpacke sie mit einem Doppelklick.
+Sobald du die Abhängigkeiten installiert hast, gehe bitte auf die [ov-client release page on github](https://github.com/gisogrimm/ov-client/releases) und lade die neueste Version von `ovbox_X.Y.Z-*_Darwin_x86_64.tgz` herunter. Sobald du sie heruntergeladen hast, entpacke sie mit einem Doppelklick.
 
 ![unpack downloaded file](macosdownloads.png)
 
