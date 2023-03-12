@@ -15,7 +15,7 @@ reconnections:
 |                                    | 24          | 136 samples | 2.8 ms  |
 |                                    | 12          | 94 samples  | 2.0 ms  |
 |                                    |             |             |         |
-| Audient EVO16                      | 96          | 284 samples | 5.9 ms  |
+| Audient EVO16 [[1]](#1)            | 96          | 284 samples | 5.9 ms  |
 |                                    | 64          | 196 samples | 4.1 ms  |
 |                                    | 48          | 164 samples | 3.4 ms  |
 |                                    | 32          | 120 samples | 2.5 ms  |
@@ -32,7 +32,7 @@ reconnections:
 | TASCAM US-16x08                    | 96          | 623 samples | 13.0 ms |
 |                                    | 48          | 327 samples | 6.8 ms  |
 |                                    |             |             |         |
-| Behringer u-phoria UMC22 [[1]](#1) | 96          | 512 samples | 10.7 ms |
+| Behringer u-phoria UMC22 [[2]](#2) | 96          | 512 samples | 10.7 ms |
 |                                    | 48          | 320 samples | 6.7 ms  |
 |                                    |             |             |         |
 | Mackie Onyx 2-2                    | 96          | 587 samples | 12.2 ms |
@@ -45,7 +45,7 @@ reconnections:
 | Superlux E205U                     | 96          | 618 samples | 12.9 ms |
 |                                    | 48          | 372 samples | 7.8 ms  |
 |                                    |             |             |         |
-| ConnectAUDIO 2/4 [[2]](#2)         | 96          | 652 samples | 13.6 ms |
+| ConnectAUDIO 2/4 [[3]](#3)         | 96          | 652 samples | 13.6 ms |
 |                                    | 48          | 620 samples | 13.0 ms |
 |                                    | 144         | 844 samples | 17.6 ms |
 |                                    |             |             |         |
@@ -56,10 +56,13 @@ well) can be used if after installation the instructions documented
 [here](https://www.hifiberry.com/docs/software/configuring-linux-3-18-x/)
 are followed.
 
-<a name="1">[1]</a> Also supports 32 kHz which is very useful in case
+<a name="1">[1]</a> Seems to be unstable on Raspberry Pi. On Desktop
+PCs, block sizes of 48 samples at 48 kHz are no problem.
+
+<a name="2">[2]</a> Also supports 32 kHz which is very useful in case
 of low upstream bandwidth.
 
-<a name="2">[2]</a> Seems to be unstable on Raspberry Pi, and with
+<a name="3">[3]</a> Seems to be unstable on Raspberry Pi, and with
 short buffers also on Desktop PCs.
 
 ----
