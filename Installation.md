@@ -208,42 +208,6 @@ For compilation instructions on Fedora, Debian and Archlinux please
 see Docker files on github:
 [[https://github.com/gisogrimm/ov-client/tree/development/docker]]
 
-### Fedora
-
-First, install the dependencies for compilation:
-
-````
-yum -y install git make gcc g++ pkg-config libxml++-devel jack-audio-connection-kit-devel liblo-devel libsndfile-devel fftw-devel gsl-devel eigen3-devel boost-devel libsamplerate-devel alsa-lib-devel libcurl-devel
-````
-
-Now, clone the repository, initialize submodules, fetch tags and compile:
-
-````
-git clone https://github.com/gisogrimm/ov-client
-cd ov-client
-git submodule init
-git submodule update
-git pull --tags
-make
-````
-
-To run the `ov-client`, you will need also `zita-njbridge`, and tools
-add realtime privileges for jack. The standard Fedora repositories do
-not contain zita-njbridge, however, this can be found using the CCRMA
-distribution, or it can be compiled from sources. Once zita-njbridge
-is installed and real-time privileges are configured, you may start
-the `ov-client` with
-
-````
-cd ov-client
-./start_ov-client.sh
-````
-
-Finally, proceed with claiming your device in the web frontend.
-
-For the display of the web mixer, also the package `node-js` is required.
-
-
 ----
 
 Documentation and images [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
