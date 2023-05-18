@@ -180,17 +180,9 @@ make packaging
 
 The compressed bundle can be found in the directory `packaging/Darwin/`.
 
-
-## Compiling from sources on Linux
-
-For compilation instructions on Fedora, Debian and Archlinux please
-see Docker files on github:
-[[https://github.com/gisogrimm/ov-client/tree/development/docker]]
-
-### Archlinux
+## Installation on Archlinux
 
 `ov-client` is available through the arch user repository.
-
 It can be installed using an AUR helper such as `yay` or `paru` as follows:
 
 `yay ov-client` or `paru ov-client`
@@ -201,17 +193,20 @@ after installation, you will need to enable realtime privileges:
 sudo usermod -a -G realtime $USER
 ````
 
-Now after logging out and in again, you may start the `ov-client` with
+Now after logging out and in again, you may start the `ov-client` 
+by typing `ov-client` in a terminal.
 
-````
-cd ov-client
-./start_ov-client.sh
-````
+for a minimal GUI, type `ovbox` instead.
 
 Finally, proceed with claiming your device in the web frontend.
 
-For the display of the web mixer, also the package `node-js` is required.
+For the display of the web mixer, the package `node-js` is required.
 
+## Compiling from sources on Linux
+
+For compilation instructions on Fedora, Debian and Archlinux please
+see Docker files on github:
+[[https://github.com/gisogrimm/ov-client/tree/development/docker]]
 
 ### Fedora
 
