@@ -189,28 +189,15 @@ see Docker files on github:
 
 ### Archlinux
 
-First, install the dependencies for compilation:
+`ov-client` is available through the arch user repository.
+
+It can be installed using an AUR helper such as `yay` or `paru` as follows:
+
+`yay ov-client` or `paru ov-client`
+
+after installation, you will need to enable realtime privileges:
 
 ````
-pacman --noconfirm -Syu git make gcc pkg-config libxml++2.6 jack2 liblo libsndfile fftw gsl eigen boost
-````
-
-Now, clone the repository, initialize submodules, fetch tags and compile:
-
-````
-git clone https://github.com/gisogrimm/ov-client
-cd ov-client
-git submodule init
-git submodule update
-git pull --tags
-make
-````
-
-To run the `ov-client`, you will need also `zita-njbridge`, and tools
-add realtime privileges for jack:
-
-````
-pacman --noconfirm -Syu zita-njbridge realtime-privileges
 sudo usermod -a -G realtime $USER
 ````
 
