@@ -73,22 +73,23 @@ mit dem Account ist nur nach der ersten Installation nötig.
 
 Es gibt die "ovbox" auch für LTS-Systeme (andere Debian-basierte Systeme können auch funktionieren). Öffne ein Terminal und gebe folgende Befehle ein:
 
-Ubuntu 20.04:
+In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm):
+
+    sudo apt install software-properties-common
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo tee /etc/apt/trusted.gpg.d/openmha-packaging.asc
+    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de jammy universe'
+
+In Ubuntu 20.04 (focal, also Debian 11 bullseye):
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de focal universe'
 
-Ubuntu 18.04:
+In Ubuntu 18.04 (bionic, also Debian 10 buster):
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de bionic universe'
 
-Ubuntu 16.04:
-
-    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
-    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de xenial universe'
-
-Debian Buster on ARM (Raspberry Pi):
+In Debian Buster on ARM (Raspberry Pi):
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     (echo "";echo "deb [arch=armhf] http://apt.hoertech.de bionic universe")|sudo tee -a /etc/apt/sources.list
