@@ -90,7 +90,7 @@ sudo apt update
 sudo apt install --assume-yes ov-client-gui
 ````
 
-To obtain the shortest possible latencies and a stable connection, the audio system should be optimized. The steps required for this are described [here](LinuxLatency.md).
+To obtain the shortest possible latencies and a stable connection, the audio system should be optimized. The steps required for this are described [here](https://github.com/gisogrimm/ovbox/wiki/LinuxLatency).
 
 You will find the ovbox application in the "Sound & Video" application menu. To start the ovbox manually, open a terminal and type:
 

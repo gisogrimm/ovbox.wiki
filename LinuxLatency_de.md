@@ -10,7 +10,7 @@ Füge diese beiden Zeilen hinzu, falls sie nicht bereits vorhanden sind:
 
 ```
 @audio - rtprio 99
-@audio - memlock unbegrenzt
+@audio - memlock unlimited
 ```
 
 Füge nun deinen Benutzer zur Gruppe `audio` hinzu:
