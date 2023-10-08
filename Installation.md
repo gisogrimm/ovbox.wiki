@@ -61,9 +61,7 @@ claim your device accidentally.
 
 ## Installation on an Ubuntu LTS and RaspiOS desktop PC
 
-If you plan to install the 'ov-client' application system on a x86 64
-bit Ubuntu LTS system (other debian based systems may also work), it
-is not recommended to use the installer described above.
+The ovbox is available for Ubuntu LTS and for other Debian-based systems, e.g. RaspiOS, as a binary package. This can be installed via the package manager of the operating system: 
 
 In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm):
 
@@ -93,6 +91,8 @@ Then install the ov-client and all dependendies with
 sudo apt update
 sudo apt install --assume-yes ov-client-gui
 ````
+
+To obtain the shortest possible latencies and a stable connection, the audio system should be optimized. The steps required for this are described [here](https://github.com/gisogrimm/ovbox/wiki/LinuxLatency).
 
 You will find the ovbox application in the "Sound & Video" application menu. To start the ovbox manually, open a terminal and type:
 
