@@ -26,6 +26,8 @@ The md5sum of the packed file is:
 b247843bf0d181bf36e9f3f815925367  2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip
 ````
 
+(An experimental image for arm64 can be found  [here](https://box.orlandoviols.com/2021-05-03-raspios-bullseye-arm64-lite-ovinstaller.zip), with the md5sum `41392711aaf392b5776ad9cb3db4e860`).
+
 Now with the Raspberry Pi imager (install from
 [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)),
 choose the image file by clicking "CHOOSE OS" and "Use custom". Select
