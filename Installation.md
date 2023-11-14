@@ -26,7 +26,7 @@ The md5sum of the packed file is:
 b247843bf0d181bf36e9f3f815925367  2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip
 ````
 
-(An experimental image for arm64 can be found  [here](https://box.orlandoviols.com/2023-05-03-raspios-bullseye-arm64-lite-ovinstaller.zip), with the md5sum `41392711aaf392b5776ad9cb3db4e860`).
+An experimental image for arm64 can be found  [here](https://box.orlandoviols.com/2023-05-03-raspios-bullseye-arm64-lite-ovinstaller.zip), with the md5sum `41392711aaf392b5776ad9cb3db4e860`. With this image the performance is slightly better, but you need to explicitely select the audio device in the "Device settings" section of the web frontend.
 
 Now with the Raspberry Pi imager (install from
 [https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)),

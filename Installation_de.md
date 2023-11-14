@@ -33,6 +33,8 @@ heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 b247843bf0d181bf36e9f3f815925367  2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip
 ````
 
+Alternativ findest du ein experimentelles Image für arm64 [hier](https://box.orlandoviols.com/2023-05-03-raspios-bullseye-arm64-lite-ovinstaller.zip), mit der md5sum `41392711aaf392b5776ad9cb3db4e860`. Mit diesem Image ist die Leistung etwas besser, aber du musst das Audiogerät im Abschnitt "Geräteeinstellungen" des Webfrontends explizit auswählen.
+
 Jetzt öffne den Raspberry Pi imager, wähle das System aus, indem du
 auf "CHOOSE OS" und dann "Use custom" (ganz unten in der Liste)
 klickst. Wähle das vorher heruntergeladene
