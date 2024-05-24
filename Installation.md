@@ -14,50 +14,50 @@ recommend to create an account before device installation.
 
 The ovbox exists as [hardware solution](https://github.com/gisogrimm/ovbox/wiki/Installation#download-pre-configured-raspios-image) or as desktop application for [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-an-ubuntu-lts-and-raspios-desktop-pc) and [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-macos).
 
-## Download pre-configured raspios image
+## Installing a ready-made system for the Raspberry Pi
 
-This is the recommended way of installing the ovbox.
+This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 
-Download the modified installer image from
-[https://box.orlandoviols.com/2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip](https://box.orlandoviols.com/2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip) (444 MB).
+Load the ovbox system onto the computer: [https://box.orlandoviols.com/2024-05-24-raspios-buster-ovbox.img.xz](https://box.orlandoviols.com/2024-05-24-raspios-buster-ovbox.img.xz) (677 MB).
 
-The md5sum of the packed file is:
-````
-b247843bf0d181bf36e9f3f815925367  2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip
-````
+If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` on Linux or MacOS, or `CertUtil -hashfile <file> MD5` on Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
-An experimental image for arm64 can be found  [here](https://box.orlandoviols.com/2023-05-03-raspios-bullseye-arm64-lite-ovinstaller.zip), with the md5sum `41392711aaf392b5776ad9cb3db4e860`. With this image the performance is slightly better, but you need to explicitely select the audio device in the "Device settings" section of the web frontend.
+```
+b2f79c3cf68cbd512f01844593494390  2024-05-24-raspios-buster-ovbox.img.xz
+```
 
-Now with the Raspberry Pi imager (install from
-[https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/)),
-choose the image file by clicking "CHOOSE OS" and "Use custom". Select
-the file
-`2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip`. Select
-the SD card and write to the card.
+Now open the Raspberry Pi imager, select the system by clicking on ‘Operating System’ and then ‘Use custom’ (at the bottom of the list). Select the previously downloaded `2024-05-24-raspios-buster-ovbox.img.xz`. The SD card must then be selected. Press ‘write’ to write the system to the SD card. Please wait until the write process and the check have been completed.
+
 
 ![raspberry pi imager](imager_custom.png)
 
-Before booting your Raspberry Pi, please make sure that
 
-- it is connected to the internet with a cable
-- a class compliant USB sound card is connected (Class compliant
-  devices use the operating system built-in drivers. To find out if
-  your USB audio interface is class compliant, you can - in most
-  cases - visit the manufacturer's web page or start a google
-  search. If the device connects automatically and it is not needed to
-  install special drivers, it is probably class compliant.)
-- headphones are connected to the USB sound card
-- the new SD card is inserted properly
+Now remove the SD card from the card reader and insert it into the Raspberry Pi.
 
-Now you can power on the Raspberry Pi. After approximately 5-10
-minutes (sometimes it may take up to 30 minutes; 1.5 GByte of data
-need to be downloaded), you should hear an announcement in the
-headphones, and you can proceed with the registration of the device
-[wiki](https://github.com/gisogrimm/ovbox/wiki#configuration-of-your-device).
+Before switching on the Raspberry Pi, please make sure that it is
 
-Please claim your device as soon as possible, to avoid that others
-claim your device accidentally.
+- it is connected to the internet via a cable;
+- a ‘class compliant’ USB sound card is connected (class compliant devices can be operated with the standard driver for USB sound cards and do not require any special drivers);
+- headphones are connected to the sound card;
+- the new SD card is inserted correctly.
 
+The Raspberry Pi can now be switched on. After about a minute, you should hear an announcement over the headphones and a new device should be displayed on the box.orlandoviols.com website. Now you can connect the device to your account: wiki.
+
+Connect your device to your account as soon as possible so that it is not accidentally claimed by others. The connection to the account is only necessary after the first installation.
+
+## Download pre-configured raspios image
+
+This installation works in the same way as with the finished system, only a different file must be selected: [https://box.orlandoviols.com/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://box.orlandoviols.com/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
+
+If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` under Linux or MacOS, or `CertUtil -hashfile <file> MD5` under Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
+
+```
+59c4a291438b366e0669d6957771ab85 2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip
+```
+
+When switching on for the first time, many system components are installed from the Internet. This process should not be interrupted as the SD card may be damaged. After about 5-10, in some cases up to 30 minutes (approx. 1.5 GB of data is downloaded from the Internet and installed), you should hear an announcement over your headphones and a new device should be displayed on the box.orlandoviols.com website. Now you can connect the device to your account: wiki.
+
+Connect your device to your account as soon as possible so that it is not accidentally claimed by others. The connection to the account is only necessary after the first installation.
 
 ## Installation on an Ubuntu LTS and RaspiOS desktop PC
 

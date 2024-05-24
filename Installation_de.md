@@ -10,8 +10,7 @@ einfacher ist, das Gerät mit dem Account zu verbinden.
 
 Die ovbox gibt es als [hardware Lösung](https://github.com/gisogrimm/ovbox/wiki/Installation_de#vorkonfiguriertes-installations-system-f%C3%BCr-den-raspberry-pi-herunterladen) oder als Desktop-Anwendung für [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-ubuntu-linux) und [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-macos).
 
-
-## Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
+## Fertiges System für den Raspberry Pi installieren
 
 Dies ist der einfachste Weg, eine ovbox zu installieren. Du brauchst
 dazu einen Computer (egal ob Windows-PC, Apple oder Linux-Computer),
@@ -20,8 +19,8 @@ USB-Soundkarte). Auf dem Computer musst du den Raspberry Pi imager
 ([https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/))
 oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 
-Lade das ovbox Installations-System auf den Computer:
-[https://box.orlandoviols.com/2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip](https://box.orlandoviols.com/2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip) (444 MB).
+Lade das ovbox System auf den Computer:
+[https://box.orlandoviols.com/2024-05-24-raspios-buster-ovbox.img.xz](https://box.orlandoviols.com/2024-05-24-raspios-buster-ovbox.img.xz) (677 MB).
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
 hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
@@ -30,15 +29,13 @@ MacOS `md5sum <datei>` ein, oder unter Windows
 `CertUtil -hashfile <datei> MD5`.  `<datei>` ist der vollständige Pfad zur
 heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 ````
-b247843bf0d181bf36e9f3f815925367  2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip
+b2f79c3cf68cbd512f01844593494390  2024-05-24-raspios-buster-ovbox.img.xz
 ````
 
-Alternativ findest du ein experimentelles Image für arm64 [hier](https://box.orlandoviols.com/2023-05-03-raspios-bullseye-arm64-lite-ovinstaller.zip), mit der md5sum `41392711aaf392b5776ad9cb3db4e860`. Mit diesem Image ist die Leistung etwas besser, aber du musst das Audiogerät im Abschnitt "Geräteeinstellungen" des Webfrontends explizit auswählen.
-
 Jetzt öffne den Raspberry Pi imager, wähle das System aus, indem du
-auf "CHOOSE OS" und dann "Use custom" (ganz unten in der Liste)
+auf "Operating System" und dann "Use custom" (ganz unten in der Liste)
 klickst. Wähle das vorher heruntergeladene
-`2021-05-07-raspios-buster-armhf-lite-ovinstaller.zip`
+`2024-05-24-raspios-buster-ovbox.img.xz`
 aus. Anschließend muss die SD-Karte ausgewählt werden. Mit "write"
 wird dann das System auf die SD-Karte geschrieben. Bitte warte, bis
 der Schreibvorgang und die Überprüfung abgeschlossen sind.
@@ -56,11 +53,36 @@ Vor dem Einschalten des Raspberry Pi stelle bitte sicher, dass
 - Kopfhörer an der Soundkarte angeschlossen sind;
 - die neue SD-Karte richtig eingesteckt ist.
 
-Jetzt kann der Raspberry Pi eingeschaltet werden. Bei diesem ersten
-Mal wird einiges aus dem Netz nachinstalliert, dabei sollte man nicht
-unterbrechen, da die SD-Karte Schaden nehmen kann.  Nach etwa 5-10, in
+Jetzt kann der Raspberry Pi eingeschaltet werden. Nach etwa einer Minute
+sollte eine Ansage über
+die Kopfhörer hörbar sein, und ein neues Gerät sollte in der Webseite
+box.orlandoviols.com angezeigt werden. Jetzt kannst du das Gerät mit
+deinem Account verbinden:
+[wiki](https://github.com/gisogrimm/ovbox/wiki/Home_de#konfiguration-der-ovbox).
+
+Verbinde dein Gerät so schnell wie möglich mit deinem Account, damit
+es nicht versehentlich von anderen beansprucht wird. Die Verbindung
+mit dem Account ist nur nach der ersten Installation nötig.
+
+
+## Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
+
+Diese Installation funktioniert genauso wie beim fertigen System, nur muss eine andere Datei ausgewählt werden:
+[https://box.orlandoviols.com/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://box.orlandoviols.com/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
+
+Wenn du sichergehen möchtest, dass der Download richtig funktioniert
+hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
+md5sum berechnen - öffne die Kommandozeile, und gebe unter Linux oder
+MacOS `md5sum <datei>` ein, oder unter Windows 
+`CertUtil -hashfile <datei> MD5`.  `<datei>` ist der vollständige Pfad zur
+heruntergeladenen Datei. Die md5-Summe sollte diese sein:
+````
+59c4a291438b366e0669d6957771ab85  2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip
+````
+
+Beim ersten Einschalten werden viele Systemkomponenten aus dem Internet nachinstalliert. Diesen Vorgang sollte man nicht unterbrechen, da die SD-Karte Schaden nehmen kann.  Nach etwa 5-10, in
 manchen Fällen auch bis zu 30 Minuten (es werden ca. 1,5 GByte Daten
-aus dem Internet geladen und installiert) sollte dann eine Ansage über
+aus dem Internet geladen und installiert) sollte eine Ansage über
 die Kopfhörer hörbar sein, und ein neues Gerät sollte in der Webseite
 box.orlandoviols.com angezeigt werden. Jetzt kannst du das Gerät mit
 deinem Account verbinden:
