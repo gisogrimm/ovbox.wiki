@@ -20,7 +20,7 @@ USB-Soundkarte). Auf dem Computer musst du den Raspberry Pi imager
 oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 
 Lade das ovbox System auf den Computer:
-[https://box.orlandoviols.com/2024-05-24-raspios-buster-ovbox.img.xz](https://box.orlandoviols.com/2024-05-24-raspios-buster-ovbox.img.xz) (677 MB).
+[https://ovbox.de/2024-05-24-raspios-buster-ovbox.img.xz](https://ovbox.de/2024-05-24-raspios-buster-ovbox.img.xz) (677 MB).
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
 hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
@@ -68,7 +68,7 @@ mit dem Account ist nur nach der ersten Installation nötig.
 ## Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
 
 Diese Installation funktioniert genauso wie beim fertigen System, nur muss eine andere Datei ausgewählt werden:
-[https://box.orlandoviols.com/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://box.orlandoviols.com/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
+[https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
 hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die

@@ -18,7 +18,7 @@ The ovbox exists as [hardware solution](https://github.com/gisogrimm/ovbox/wiki/
 
 This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 
-Load the ovbox system onto the computer: [https://box.orlandoviols.com/2024-05-24-raspios-buster-ovbox.img.xz](https://box.orlandoviols.com/2024-05-24-raspios-buster-ovbox.img.xz) (677 MB).
+Load the ovbox system onto the computer: [https://ovbox.de/2024-05-24-raspios-buster-ovbox.img.xz](https://ovbox.de/2024-05-24-raspios-buster-ovbox.img.xz) (677 MB).
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` on Linux or MacOS, or `CertUtil -hashfile <file> MD5` on Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
@@ -47,7 +47,7 @@ Connect your device to your account as soon as possible so that it is not accide
 
 ## Download pre-configured raspios image
 
-This installation works in the same way as with the finished system, only a different file must be selected: [https://box.orlandoviols.com/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://box.orlandoviols.com/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
+This installation works in the same way as with the finished system, only a different file must be selected: [https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` under Linux or MacOS, or `CertUtil -hashfile <file> MD5` under Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
