@@ -144,7 +144,7 @@ Install [brew](https://brew.sh/) first:
 
 Then install all dependencies:
 ````
-brew install pkgconfig glibmm jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils libsoundio xerces-c cmake
+brew install pkgconfig glibmm jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils libsoundio xerces-c cmake libltc libmatio
 ````
 
 For access to the web mixer you also need `node-js`:
