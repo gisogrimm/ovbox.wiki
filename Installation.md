@@ -142,9 +142,9 @@ Install [brew](https://brew.sh/) first:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ````
 
-Then install all dependencies:
+Then install all dependencies (see [macos workflows](https://github.com/gisogrimm/ov-client/tree/master/.github/workflows) for an up-to-date list):
 ````
-brew install pkgconfig glibmm jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils libsoundio xerces-c cmake libltc libmatio
+brew install pkgconfig glibmm jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils libsoundio xerces-c cmake jpeg libltc libmatio
 ````
 
 For access to the web mixer you also need `node-js`:
