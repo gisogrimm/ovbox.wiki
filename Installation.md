@@ -41,7 +41,7 @@ Before switching on the Raspberry Pi, please make sure that it is
 - headphones are connected to the sound card;
 - the new SD card is inserted correctly.
 
-The Raspberry Pi can now be switched on. After about a minute, you should hear an announcement over the headphones and a new device should be displayed on the box.orlandoviols.com website. Now you can connect the device to your account: wiki.
+The Raspberry Pi can now be switched on. After about a minute, you should hear an announcement over the headphones and a new device should be displayed on the box.orlandoviols.com website. Now you can connect the device to your account: [wiki](https://github.com/gisogrimm/ovbox/wiki#connecting-your-device-with-your-account).
 
 Connect your device to your account as soon as possible so that it is not accidentally claimed by others. The connection to the account is only necessary after the first installation.
 
