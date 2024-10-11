@@ -14,7 +14,7 @@ recommend to create an account before device installation.
 
 The ovbox exists as [hardware solution](https://github.com/gisogrimm/ovbox/wiki/Installation#download-pre-configured-raspios-image) or as desktop application for [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-an-ubuntu-lts-and-raspios-desktop-pc) and [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-macos).
 
-## Installing a ready-made system for the Raspberry Pi
+## Installing a ready-made system for the Raspberry Pi 4B
 
 This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 
@@ -45,9 +45,12 @@ The Raspberry Pi can now be switched on. After about a minute, you should hear a
 
 Connect your device to your account as soon as possible so that it is not accidentally claimed by others. The connection to the account is only necessary after the first installation.
 
+### Note:
+Currently only Raspberry Pi 4B and 3B+ are supported. An Installer for Raspberry Pi 5 is currently under development.
+
 ## Download pre-configured raspios image
 
-This installation works in the same way as with the finished system, only a different file must be selected: [https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
+As an alternative to the ready-made system, it is possible to use a smaller network installer image. This installation works in the same way as the finished system, except that a different file must be selected: [https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` under Linux or MacOS, or `CertUtil -hashfile <file> MD5` under Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
