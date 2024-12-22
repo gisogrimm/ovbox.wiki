@@ -138,7 +138,7 @@ Du kannst die jack-Ports jetzt mit deiner bevorzugten Audiosoftware verwenden. B
 
 ## Installation auf MacOS
 
-Die ovbox wurde unter macOS 12 (monterey) und macOS 13 (ventura) getestet. Frühere Versionen von macOS werden wahrscheinlich nicht funktionieren.
+Die ovbox wurde unter macOS 12 (monterey) bis macOS 15 (Sequioa) getestet. Frühere Versionen von macOS werden wahrscheinlich nicht funktionieren.
 
 Um die ovbox unter macOS zu betreiben, werden einige zusätzliche Tools benötigt. Das wichtigste davon ist das Audio-Backend *jack audio connection kit*. Dieses kann von [jackaudio.org](https://jackaudio.org/) installiert werden. Navigiere zum Abschnitt Downloads und installiere den neuesten Universal Installer. Die andere Abhängigkeit ist node-js, die für den lokalen Webmixer benötigt wird. Diese kann von [nodejs.org](https://nodejs.org/) installiert werden. Um node-js zu installieren, lade das macOS-Installationsprogramm herunter und führe es aus.
 
@@ -156,6 +156,15 @@ Du kannst *ovbox* starten, indem du auf das ovbox-Symbol klickst. Beim ersten St
 ![start ovbox](macosovbox.png)
 
 Bitte bedenke, dass die Gerätekennung unterschiedlich ist, je nachdem du im WLAN bist oder ein Netzwerkkabel verwendest.
+
+### Installation über homebrew
+
+Die ovbox kann über das homebrew System installiert werden:
+
+```
+brew install gisogrimm/tab/ovbox
+```
+
 
 ### Aktualisierung
 

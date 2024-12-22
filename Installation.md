@@ -109,9 +109,9 @@ remote configuration of your system or any of your peers. To ensure
 persistent port connections you may use the 'extra ports' field in the
 'expert settings' of the 'device settings' dialog.
 
-## Installation on macOS
+## Installation on MacOS
 
-The ovbox was tested under macOS 12 (monterey) and macOS 13 (ventura). Earlier versions of macOS will probably not work.
+The ovbox was tested under MacOS 12 (monterey), MacOS 13 (ventura), MacOS 14 (Sonoma) and MacOS 15 (Sequoia). Earlier versions of macOS will probably not work.
 
 To run the ovbox under macOS, some additional tools are needed. The most important one is the audio backend *jack audio connection kit*. This can be installed from [jackaudio.org](https://jackaudio.org/). Navigate to the downloads section and install the latest universal installer. The other dependency is node-js, required for the local web mixer. This can be installed from [nodejs.org](https://nodejs.org/). To install node-js, download the macOS installer and execute it.
 
@@ -129,6 +129,14 @@ You can start *ovbox* by clicking on the ovbox icon. Depending on your security 
 ![start ovbox](macosovbox.png)
 
 Please keep in mind that the device identifier is different depending on whether you are on Wi-Fi or using a network cable.
+
+### Installation via brew
+
+The ovbox can be installed via brew as a homebrew tap:
+
+```
+brew install gisogrimm/tab/ovbox
+```
 
 ### Update
 
