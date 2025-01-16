@@ -221,6 +221,19 @@ For compilation instructions on Fedora, Debian and Archlinux please
 see Docker files on github:
 [[https://github.com/gisogrimm/ov-client/tree/development/docker]]
 
+## Installation on Windows
+
+A preliminary version for Windows can be found here:
+[[https://github.com/gisogrimm/ov-client/releases/tag/prerelease_win_v0.26.17]]
+
+Download and unzip the zip file and double click the file `ovbox.bat'.
+
+Please note that you may need to increase the jitter buffer length to
+work on Windows. The latency is likely to be much higher than using a
+Raspberry Pi. A simple test showed the best delay performance using
+the `Windows WDM-KS` audio API.
+
+
 ----
 
 Documentation and images [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
