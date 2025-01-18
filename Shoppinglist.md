@@ -8,27 +8,16 @@ microphone, headphones and cables.
 
 # Raspberry Pi
 
-Version 4B is recommended, the 3B+ might work but has significantly
-lower performance. 2 GB RAM and a 16 GB SD card are sufficient.
+Version 4B is recommended, the 3B+ may work but has significantly lower performance. 2GB of RAM and a 16GB SD card are sufficient. Raspberry Pi 5 is not supported yet (work in progress).
 
-Reichelt offers bundles with case, power supply and SD card:
+A complete set with passive cooling is recommended, e.g. from this seller:
 
-[Das Raspberry PI 4 B 2GB Black-Bundle](https://www.reichelt.de/das-raspberry-pi-4-b-2gb-black-bundle-rpi4-bbdl-2gb-p278255.html)
+[Berrybase RPi 4B kit](https://www.berrybase.de/raspberry-pi-4-computer-modell-b-4gb-ram-full-armor-kit)
 
-[Das reichelt Raspberry PI 4 B 2 GB All-In-Bundle](https://www.reichelt.de/das-reichelt-raspberry-pi-4-b-2-gb-all-in-bundle-rpi-4b-2gb-allin-p263082.html)
+A micro-SD card is also needed:
 
-You will also need a network cable, e.g.,:
+[SD card](https://www.berrybase.de/sandisk-extreme-micro-sdhc-a1-uhs-i-u3-speicherkarte-adapter-32gb)
 
-[network cable](https://www.reichelt.de/cat-6-flach-patchkabel-u-ftp-7-5-m-schwarz-goobay-94236-p286856.html)
-
-
-Another hardware vendor option is Berrybase:
-
-[microSD card](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/speicherkarten/sandisk-ultra-microsdhc-a1-98mb/s-class-10-speicherkarte-43-adapter-32gb),
-[network cable](https://www.berrybase.de/netzwerk/patchkabel-netzwerkkabel/cat-patchkabel/bestellartikel/cat-6-netzwerkkabel-f/utp-flach-wei-223),
-[power adapter](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/stromversorgung/netzteile-fuer-die-steckdose/offizielles-raspberry-pi-usb-c-netzteil-5-1v/3-0a-eu-schwarz),
-[case](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/raspberry-swag/offizielles-geh-228-use-f-252-r-raspberry-pi-4-schwarz/grau) and
-[Raspberry Pi 4B](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/boards/raspberry-pi-4-computer-modell-b-2gb-ram)
 
 You may also ask your local electronics shop.
 
@@ -50,7 +39,7 @@ Also the version with two microphone inputs works well:
 When using the 4i4 you will need an external power supply, because the
 Raspberry Pi USB power does not provide sufficiently high current.
 
-A cheaper solution:
+A cheaper solution (more noise, less robust):
 
 [Behringer U-Phoria UM2](https://www.thomann.de/de/behringer_u_phoria_um2.htm)
 

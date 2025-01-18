@@ -10,27 +10,18 @@ Soundkarte, ein Mikrofon, Kopfhörer und Kabel.
 # Raspberry Pi
 
 Am besten ist die Version 4B. Der 3B+ geht auch, hat aber deutlich
-geringere Leistung. 2 GB RAM und eine 16 GB SD-Karte sind ausreichend.
+geringere Leistung. 2 GB RAM und eine 16 GB SD-Karte sind ausreichend.  Raspberry Pi 5 wird noch nicht unterstützt (in Arbeit).
 
-Reichelt bietet Komplettsets mit Gehäuse, Netzteil und SD-Karte an:
+Empfohlen wird ein Komplettset mit passiver Kühlung, z. B. von diesem Anbieter:
 
-[Das Raspberry PI 4 B 2GB Black-Bundle](https://www.reichelt.de/das-raspberry-pi-4-b-2gb-black-bundle-rpi4-bbdl-2gb-p278255.html)
+[Berrybase RPi 4B kit](https://www.berrybase.de/raspberry-pi-4-computer-modell-b-4gb-ram-full-armor-kit)
 
-[Das reichelt Raspberry PI 4 B 2 GB All-In-Bundle](https://www.reichelt.de/das-reichelt-raspberry-pi-4-b-2-gb-all-in-bundle-rpi-4b-2gb-allin-p263082.html)
+Eine micro-SD Karte wird ebenfalls benötigt:
 
-Du benötigst auch ein Netzwerkkabel, z.B.:
-
-[network cable](https://www.reichelt.de/cat-6-flach-patchkabel-u-ftp-7-5-m-schwarz-goobay-94236-p286856.html)
+[SD card](https://www.berrybase.de/sandisk-extreme-micro-sdhc-a1-uhs-i-u3-speicherkarte-adapter-32gb)
 
 
-Ein anderer Verkäufer mit vergleichbaren Preisen und Lieferzeiten ist
-Berrybase:
 
-[microSD card](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/speicherkarten/sandisk-ultra-microsdhc-a1-98mb/s-class-10-speicherkarte-43-adapter-32gb),
-[network cable](https://www.berrybase.de/netzwerk/patchkabel-netzwerkkabel/cat-patchkabel/bestellartikel/cat-6-netzwerkkabel-f/utp-flach-wei-223),
-[power adapter](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/stromversorgung/netzteile-fuer-die-steckdose/offizielles-raspberry-pi-usb-c-netzteil-5-1v/3-0a-eu-schwarz),
-[case](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/raspberry-swag/offizielles-geh-228-use-f-252-r-raspberry-pi-4-schwarz/grau) and
-[Raspberry Pi 4B](https://www.berrybase.de/raspberry-pi-co/raspberry-pi/boards/raspberry-pi-4-computer-modell-b-2gb-ram)
 
 Du kannst auch im nächsten Elektronikladen nachfragen.
 
@@ -41,7 +32,7 @@ Die meisten Class Compliant USB-Soundkarten sollten
 funktionieren. Eine Liste von getesteten Soundkarten und deren
 Hardware-Verzögerung ist hier: [Soundcards](Soundcards.md)
 
-Eine der besten Karten ist
+Eine der besten Soundkarten ist
 
 [Focusrite Scarlett solo](https://www.thomann.de/de/focusrite_scarlett_solo_3rd_gen.htm)
 
