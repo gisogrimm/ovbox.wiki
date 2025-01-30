@@ -46,16 +46,24 @@ The Raspberry Pi can now be switched on. After about a minute, you should hear a
 Connect your device to your account as soon as possible so that it is not accidentally claimed by others. The connection to the account is only necessary after the first installation.
 
 ### Note:
-Currently only Raspberry Pi 4B and 3B+ are supported. An Installer for Raspberry Pi 5 is currently under development.
+Currently only Raspberry Pi 4B and 3B+ are supported. An Installer for Raspberry Pi 5 is currently under development, see below.
 
-## Download pre-configured raspios image
+## Download pre-configured raspios installation image
 
-As an alternative to the ready-made system, it is possible to use a smaller network installer image. This installation works in the same way as the finished system, except that a different file must be selected: [https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
+As an alternative to the ready-made system, it is possible to use a smaller network installer image. This installation works in the same way as the finished system, except that a different file must be selected. For the Raspberry Pi 3B+ and 4 it is: [https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` under Linux or MacOS, or `CertUtil -hashfile <file> MD5` under Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
 ```
 59c4a291438b366e0669d6957771ab85 2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip
+```
+
+For the Raspberry Pi 5 the image is [https://ovbox.de/2024-11-19-raspios-bookworm-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-11-19-raspios-bookworm-arm64-lite-ovinstaller.zip) (672 MB).
+
+Please note that support for Raspberry Pi 5 is still experimental. The md5 sum should be this:
+
+```
+77d405264285382955d266e6433da55b  2024-11-19-raspios-bookworm-arm64-lite-ovinstaller.zip
 ```
 
 When switching on for the first time, many system components are installed from the Internet. This process should not be interrupted as the SD card may be damaged. After about 5-10, in some cases up to 30 minutes (approx. 1.5 GB of data is downloaded from the Internet and installed), you should hear an announcement over your headphones and a new device should be displayed on the box.orlandoviols.com website. Now you can connect the device to your account: wiki.

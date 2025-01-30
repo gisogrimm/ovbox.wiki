@@ -28,6 +28,7 @@ md5sum berechnen - öffne die Kommandozeile, und gebe unter Linux oder
 MacOS `md5sum <datei>` ein, oder unter Windows 
 `CertUtil -hashfile <datei> MD5`.  `<datei>` ist der vollständige Pfad zur
 heruntergeladenen Datei. Die md5-Summe sollte diese sein:
+
 ````
 b2f79c3cf68cbd512f01844593494390  2024-05-24-raspios-buster-ovbox.img.xz
 ````
@@ -67,8 +68,9 @@ mit dem Account ist nur nach der ersten Installation nötig.
 
 ## Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
 
-Diese Installation funktioniert genauso wie beim fertigen System, nur muss eine andere Datei ausgewählt werden:
-[https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
+Diese Installation funktioniert genauso wie beim fertigen System, nur muss eine andere Datei ausgewählt werden. Für den Raspberry Pi 3B+ und 4 ist es diese:
+
+[https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB)
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
 hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
@@ -79,6 +81,17 @@ heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 ````
 59c4a291438b366e0669d6957771ab85  2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip
 ````
+
+Für den Raspberry Pi 5 ist es dieses Image:
+
+[https://ovbox.de/2024-11-19-raspios-bookworm-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-11-19-raspios-bookworm-arm64-lite-ovinstaller.zip) (672 MB)
+
+Bitte beachte, dass die Unterstützung für Raspberry Pi 5 noch in einem experimentellen Stadium ist. Die md5-Summe ist:
+
+```
+77d405264285382955d266e6433da55b  2024-11-19-raspios-bookworm-arm64-lite-ovinstaller.zip
+```
+
 
 Beim ersten Einschalten werden viele Systemkomponenten aus dem Internet nachinstalliert. Diesen Vorgang sollte man nicht unterbrechen, da die SD-Karte Schaden nehmen kann.  Nach etwa 5-10, in
 manchen Fällen auch bis zu 30 Minuten (es werden ca. 1,5 GByte Daten
