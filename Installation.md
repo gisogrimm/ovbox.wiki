@@ -2,15 +2,9 @@
 
  [deutsche Version](https://github.com/gisogrimm/ovbox/wiki/Installation_de)
 
-The installation instructions are probably incomplete, however, they may
-give a rough idea of the steps involved. Any comments and improvements are
-welcome!
+The installation instructions are probably incomplete, but should give a rough idea of the steps involved. Comments and improvements are welcome!
 
-To use the ovbox hardware or ov-client desktop application after
-successful installation (e.g., for connecting with other users), you
-will need an account on the configuration frontend
-[https://box.orlandoviols.com/](https://box.orlandoviols.com/). We
-recommend to create an account before device installation.
+To use the ovbox hardware or the ov-client desktop application after successful installation (e.g. to connect to other users), you need an account on the configuration frontend [https://box.orlandoviols.com/](https://box.orlandoviols.com/). We recommend that you create an account before installing the device.
 
 The ovbox exists as [hardware solution](https://github.com/gisogrimm/ovbox/wiki/Installation#download-pre-configured-raspios-image) or as desktop application for [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-an-ubuntu-lts-and-raspios-desktop-pc) and [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-macos).
 
@@ -98,18 +92,18 @@ In Debian Buster on ARM (Raspberry Pi):
 
 Then install the ov-client and all dependendies with
 
-````
+```
 sudo apt update
 sudo apt install --assume-yes ov-client-gui
-````
+```
 
 To obtain the shortest possible latencies and a stable connection, the audio system should be optimized. The steps required for this are described [here](https://github.com/gisogrimm/ovbox/wiki/LinuxLatency).
 
 You will find the ovbox application in the "Sound & Video" application menu. To start the ovbox manually, open a terminal and type:
 
-````
+```
 ovbox
-````
+```
 
 You may now use the jack ports with your preferred audio
 software. Please note that ports may disappear and re-appear after
@@ -123,12 +117,7 @@ The ovbox was tested under MacOS 12 (monterey), MacOS 13 (ventura), MacOS 14 (So
 
 To run the ovbox under macOS, some additional tools are needed. The most important one is the audio backend *jack audio connection kit*. This can be installed from [jackaudio.org](https://jackaudio.org/). Navigate to the downloads section and install the latest universal installer. The other dependency is node-js, required for the local web mixer. This can be installed from [nodejs.org](https://nodejs.org/). To install node-js, download the macOS installer and execute it.
 
-Alternatively, these tools can be installed via brew if you are familiar with the homebrew system:
-```
-brew install jack node
-```
-
-Once you have installed the dependencies, please go to the [ov-client release page on github](https://github.com/gisogrimm/ov-client/releases) and download the latest version of `ovbox_X.Y.Z-*_Darwin_x86_64.tgz`. Once downloaded, doubleclick to unpack.
+Once you have installed the dependencies, please go to the [ov-client release page on github](https://github.com/gisogrimm/ov-client/releases/tag/v0.24.2) and download version `ovbox_0.24.2-1-24012f2_macOS-12.7.5_x86_64.tgz`. Once downloaded, doubleclick to unpack.
 
 ![unpack downloaded file](macosdownloads.png)
 
@@ -157,47 +146,47 @@ Install the required dependencies via brew and compile the
 
 Install [brew](https://brew.sh/) first:
 
-````
+```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
-````
+```
 
 Then install all dependencies (see [macos workflows](https://github.com/gisogrimm/ov-client/tree/master/.github/workflows) for an up-to-date list):
-````
+```
 brew install pkgconfig glibmm jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils libsoundio xerces-c cmake jpeg libltc libmatio
-````
+```
 
 For access to the web mixer you also need `node-js`:
-````
+```
 brew install node
-````
+```
 
 Afterwards checkout this project:
-````
+```
 git clone https://github.com/gisogrimm/ov-client
 cd ov-client
 git submodule update --init --recursive
-````
+```
 Now compile it:
-````
+```
 make
-````
+```
 
 To start the binaries, some environment variables need to be set in a
 way that the plugins will be found. This is handled by the scripts
-````
+```
 ./start_ov-client.sh
-````
+```
 for the command line version, and 
-````
+```
 ./start_ovbox.sh
-````
+```
 for the GUI version.
 
 Alternatively, you make create an application bundle with
 
-````
+```
 make packaging
-````
+```
 
 The compressed bundle can be found in the directory `packaging/Darwin/`.
 
@@ -210,9 +199,9 @@ It can be installed using an AUR helper such as `yay` or `paru` as follows:
 
 after installation, you will need to enable realtime privileges:
 
-````
+```
 sudo usermod -a -G realtime $USER
-````
+```
 
 Now after logging out and in again, you may start the `ov-client` 
 by typing `ov-client` in a terminal.
