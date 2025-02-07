@@ -8,9 +8,16 @@ einen Zugang zur Webseite
 besten legst du einen Account vor der Installation an, damit es später
 einfacher ist, das Gerät mit dem Account zu verbinden.
 
-Die ovbox gibt es als [hardware Lösung](https://github.com/gisogrimm/ovbox/wiki/Installation_de#vorkonfiguriertes-installations-system-f%C3%BCr-den-raspberry-pi-herunterladen) oder als Desktop-Anwendung für [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-ubuntu-linux) und [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation_de#installation-auf-macos).
+Die ovbox gibt es für:
+[Raspberry Pi](#rpi) /
+[Linux Desktop](#linux) /
+[MacOS](#macos) /
+[Windows](#win)
 
-## Fertiges System für den Raspberry Pi installieren
+<a name="rpi"></a>
+## Raspberry Pi
+
+### Fertiges System für den Raspberry Pi installieren
 
 Dies ist der einfachste Weg, eine ovbox zu installieren. Du brauchst
 dazu einen Computer (egal ob Windows-PC, Apple oder Linux-Computer),
@@ -29,9 +36,9 @@ MacOS `md5sum <datei>` ein, oder unter Windows
 `CertUtil -hashfile <datei> MD5`.  `<datei>` ist der vollständige Pfad zur
 heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 
-````
+```
 b2f79c3cf68cbd512f01844593494390  2024-05-24-raspios-buster-ovbox.img.xz
-````
+```
 
 Jetzt öffne den Raspberry Pi imager, wähle das System aus, indem du
 auf "Operating System" und dann "Use custom" (ganz unten in der Liste)
@@ -66,7 +73,7 @@ es nicht versehentlich von anderen beansprucht wird. Die Verbindung
 mit dem Account ist nur nach der ersten Installation nötig.
 
 
-## Vorkonfiguriertes Installations-System für den Raspberry Pi herunterladen
+### Vorkonfiguriertes Installations-System für Raspberry Pi 3B+ und 4B
 
 Diese Installation funktioniert genauso wie beim fertigen System, nur muss eine andere Datei ausgewählt werden. Für den Raspberry Pi 3B+ und 4 ist es diese:
 
@@ -78,9 +85,11 @@ md5sum berechnen - öffne die Kommandozeile, und gebe unter Linux oder
 MacOS `md5sum <datei>` ein, oder unter Windows 
 `CertUtil -hashfile <datei> MD5`.  `<datei>` ist der vollständige Pfad zur
 heruntergeladenen Datei. Die md5-Summe sollte diese sein:
-````
+```
 59c4a291438b366e0669d6957771ab85  2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip
-````
+```
+
+### Vorkonfiguriertes Installations-System für Raspberry Pi 5
 
 Für den Raspberry Pi 5 ist es dieses Image:
 
@@ -106,7 +115,10 @@ es nicht versehentlich von anderen beansprucht wird. Die Verbindung
 mit dem Account ist nur nach der ersten Installation nötig.
 
 
-## Installation auf Ubuntu Linux
+<a name="linux"></a>
+## Desktop Linux
+
+### Installation über apt repository (Ubuntu LTS / Debian) auf x86_64 and 32-Bit arm Prozessoren
 
 Es gibt die "ovbox" auch für LTS-Systeme (andere Debian-basierte Systeme können auch funktionieren). Öffne ein Terminal und gebe folgende Befehle ein:
 
@@ -134,22 +146,48 @@ In Debian Buster on ARM (Raspberry Pi):
 
 Dann für alle Systeme:
 
-````
+```
 sudo apt update
 sudo apt install --assume-yes ov-client-gui
-````
+```
 
 Um möglichst kurze Latenzen und eine stabile Verbindung zu erhalten, sollte das Audiosystem optimiert werden. Die dafür notwendigen Schritte sind [hier](https://github.com/gisogrimm/ovbox/wiki/LinuxLatency_de) beschrieben.
 
 Du findest die ovbox-Anwendung im Anwendungsmenü "Sound & Video". Um die ovbox manuell zu starten, öffne ein Terminal und schreibe:
 
-````
+```
 ovbox
-````
+```
 
 Du kannst die jack-Ports jetzt mit deiner bevorzugten Audiosoftware verwenden. Bitte beachte, dass die Ports nach der Konfiguration deines Systems über das Webinterface oder einer deiner Gegenstellen verschwinden und wieder auftauchen können. Um dauerhafte Port-Verbindungen zu gewährleisten, kannst du das Feld "extra ports Ports" in den "Experteneinstellungen" des Dialogs "Device settings" verwenden.
 
-## Installation auf MacOS
+
+### Installation on Archlinux
+
+`ov-client` is available through the arch user repository.
+It can be installed using an AUR helper such as `yay` or `paru` as follows:
+
+`yay ov-client` or `paru ov-client`
+
+after installation, you will need to enable realtime privileges:
+
+```
+sudo usermod -a -G realtime $USER
+```
+
+Now after logging out and in again, you may start the `ov-client` 
+by typing `ov-client` in a terminal.
+
+for a minimal GUI, type `ovbox` instead.
+
+Finally, proceed with claiming your device in the web frontend.
+
+For the display of the web mixer, the package `node-js` is required.
+
+<a name="macos"></a>
+## MacOS
+
+### Download der ovbox.app
 
 Die ovbox wurde unter macOS 12 (monterey) bis macOS 15 (Sequioa) getestet. Frühere Versionen von macOS werden wahrscheinlich nicht funktionieren.
 
@@ -179,10 +217,26 @@ brew install gisogrimm/tab/ovbox
 ```
 
 
-### Aktualisierung
 
-Um die ovbox unter macOS zu aktualisieren, reicht es in der Regel aus, die neueste veröffentlichte Version von Github herunterzuladen und zu entpacken.
+<a name="win"></a>
+## Windows
 
+Eine vorläufige Version für Windows gibt es hier:
+[ov-client-0.27.1-206532d-windows.zip](https://github.com/gisogrimm/ov-client/releases/download/v0.27.1/ov-client-0.27.1-206532d-windows.zip)
+
+Lade diese herunter und entpacke sie. Die ovbox kannst Du mit
+Doppelklick auf `ovbox.bat` starten.
+
+Bitte beachte, dass du die Jitter-Bufferlänge möglicherweise erhöhen
+musst, um unter Windows zu arbeiten. Die Latenzzeit ist wahrscheinlich
+viel höher als bei Verwendung eines Raspberry Pi. Ein einfacher Test
+zeigte die beste Verzögerungsleistung bei Verwendung der `Windows
+WDM-KS`-Audio-API.
 
 Für weitere Installationsmöglichkeiten siehe [Englische
 Seiten](https://github.com/gisogrimm/ovbox/wiki/Installation#option-2-install-with-installer-script).
+
+
+----
+
+Documentation and images [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
