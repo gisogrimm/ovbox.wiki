@@ -6,9 +6,16 @@ The installation instructions are probably incomplete, but should give a rough i
 
 To use the ovbox hardware or the ov-client desktop application after successful installation (e.g. to connect to other users), you need an account on the configuration frontend [https://box.orlandoviols.com/](https://box.orlandoviols.com/). We recommend that you create an account before installing the device.
 
-The ovbox exists as [hardware solution](https://github.com/gisogrimm/ovbox/wiki/Installation#download-pre-configured-raspios-image) or as desktop application for [Ubuntu Linux](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-an-ubuntu-lts-and-raspios-desktop-pc) and [macOS](https://github.com/gisogrimm/ovbox/wiki/Installation#installation-on-macos).
+Installation available on: 
+[Raspberry Pi](#rpi) /
+[Linux Desktop](#linux) /
+[MacOS](#macos) /
+[Windows](#win)
 
-## Installing a ready-made system for the Raspberry Pi 4B
+<a name="rpi"></a>
+## Raspberry Pi
+
+### Ready-made system for Raspberry Pi 4B
 
 This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 
@@ -39,10 +46,7 @@ The Raspberry Pi can now be switched on. After about a minute, you should hear a
 
 Connect your device to your account as soon as possible so that it is not accidentally claimed by others. The connection to the account is only necessary after the first installation.
 
-### Note:
-Currently only Raspberry Pi 4B and 3B+ are supported. An Installer for Raspberry Pi 5 is currently under development, see below.
-
-## Download pre-configured raspios installation image
+### Pre-configured raspios installation image for Raspberry Pi 3B+ and 4B
 
 As an alternative to the ready-made system, it is possible to use a smaller network installer image. This installation works in the same way as the finished system, except that a different file must be selected. For the Raspberry Pi 3B+ and 4 it is: [https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip) (508 MB).
 
@@ -51,6 +55,8 @@ If you want to make sure that the download worked correctly, you can check the i
 ```
 59c4a291438b366e0669d6957771ab85 2024-03-12-raspios-bullseye-arm64-lite-ovinstaller.zip
 ```
+
+### Pre-configured raspios installation image for Raspberry Pi 5
 
 For the Raspberry Pi 5 the image is [https://ovbox.de/2024-11-19-raspios-bookworm-arm64-lite-ovinstaller.zip](https://ovbox.de/2024-11-19-raspios-bookworm-arm64-lite-ovinstaller.zip) (672 MB).
 
@@ -64,27 +70,30 @@ When switching on for the first time, many system components are installed from 
 
 Connect your device to your account as soon as possible so that it is not accidentally claimed by others. The connection to the account is only necessary after the first installation.
 
-## Installation on an Ubuntu LTS and RaspiOS desktop PC
+<a name="linux"></a>
+## Desktop Linux
+
+### Installation via apt repository (Ubuntu LTS / Debian) on x86_64 and 32-Bit arm
 
 The ovbox is available for Ubuntu LTS and for other Debian-based systems, e.g. RaspiOS, as a binary package. This can be installed via the package manager of the operating system: 
 
-In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm):
+In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm), x86_64:
 
     sudo apt install software-properties-common
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo tee /etc/apt/trusted.gpg.d/openmha-packaging.asc
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de jammy universe'
 
-In Ubuntu 20.04 (focal, also Debian 11 bullseye):
+In Ubuntu 20.04 (focal, also Debian 11 bullseye), x86_64:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de focal universe'
 
-In Ubuntu 18.04 (bionic, also Debian 10 buster):
+In Ubuntu 18.04 (bionic, also Debian 10 buster), x86_64:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de bionic universe'
 
-In Debian Buster on ARM (Raspberry Pi):
+In Debian Buster on ARM (Raspberry Pi), 32-Bit arm:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     (echo "";echo "deb [arch=armhf] http://apt.hoertech.de bionic universe")|sudo tee -a /etc/apt/sources.list
@@ -111,86 +120,7 @@ remote configuration of your system or any of your peers. To ensure
 persistent port connections you may use the 'extra ports' field in the
 'expert settings' of the 'device settings' dialog.
 
-## Installation on MacOS
-
-The ovbox was tested under MacOS 12 (monterey), MacOS 13 (ventura), MacOS 14 (Sonoma) and MacOS 15 (Sequoia). Earlier versions of macOS will probably not work.
-
-To run the ovbox under macOS, some additional tools are needed. The most important one is the audio backend *jack audio connection kit*. This can be installed from [jackaudio.org](https://jackaudio.org/). Navigate to the downloads section and install the latest universal installer. The other dependency is node-js, required for the local web mixer. This can be installed from [nodejs.org](https://nodejs.org/). To install node-js, download the macOS installer and execute it.
-
-Once you have installed the dependencies, please go to the [ov-client release page on github](https://github.com/gisogrimm/ov-client/releases/tag/v0.24.2) and download version `ovbox_0.24.2-1-24012f2_macOS-12.7.5_x86_64.tgz`. Once downloaded, doubleclick to unpack.
-
-![unpack downloaded file](macosdownloads.png)
-
-You can start *ovbox* by clicking on the ovbox icon. Depending on your security settings you might need to press the command key when starting it for the first time.
-
-![start ovbox](macosovbox.png)
-
-Please keep in mind that the device identifier is different depending on whether you are on Wi-Fi or using a network cable.
-
-### Installation via brew
-
-The ovbox can be installed via brew as a homebrew tap:
-
-```
-brew install gisogrimm/tab/ovbox
-```
-
-### Update
-
-To update ovbox under macOS, it is usually sufficient to download the latest published version from Github and unpack it.
-
-### Compile yourself
-
-Install the required dependencies via brew and compile the
-'ov-client' from sources:
-
-Install [brew](https://brew.sh/) first:
-
-```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
-```
-
-Then install all dependencies (see [macos workflows](https://github.com/gisogrimm/ov-client/tree/master/.github/workflows) for an up-to-date list):
-```
-brew install pkgconfig glibmm jack liblo libsndfile gtkmm3 eigen boost gsl fftw libsamplerate cpprestsdk nlohmann-json openssl coreutils libsoundio xerces-c cmake jpeg libltc libmatio
-```
-
-For access to the web mixer you also need `node-js`:
-```
-brew install node
-```
-
-Afterwards checkout this project:
-```
-git clone https://github.com/gisogrimm/ov-client
-cd ov-client
-git submodule update --init --recursive
-```
-Now compile it:
-```
-make
-```
-
-To start the binaries, some environment variables need to be set in a
-way that the plugins will be found. This is handled by the scripts
-```
-./start_ov-client.sh
-```
-for the command line version, and 
-```
-./start_ovbox.sh
-```
-for the GUI version.
-
-Alternatively, you make create an application bundle with
-
-```
-make packaging
-```
-
-The compressed bundle can be found in the directory `packaging/Darwin/`.
-
-## Installation on Archlinux
+### Installation on Archlinux
 
 `ov-client` is available through the arch user repository.
 It can be installed using an AUR helper such as `yay` or `paru` as follows:
@@ -212,18 +142,40 @@ Finally, proceed with claiming your device in the web frontend.
 
 For the display of the web mixer, the package `node-js` is required.
 
-## Compiling from sources on Linux
+<a name="macos"></a>
+## MacOS
 
-For compilation instructions on Fedora, Debian and Archlinux please
-see Docker files on github:
-[[https://github.com/gisogrimm/ov-client/tree/development/docker]]
+### Download ovbox.app
 
-## Installation on Windows
+The ovbox was tested under MacOS 12 (monterey), MacOS 13 (ventura), MacOS 14 (Sonoma) and MacOS 15 (Sequoia). Earlier versions of macOS will probably not work.
+
+To run the ovbox under macOS, some additional tools are needed. The most important one is the audio backend *jack audio connection kit*. This can be installed from [jackaudio.org](https://jackaudio.org/). Navigate to the downloads section and install the latest universal installer. The other dependency is node-js, required for the local web mixer. This can be installed from [nodejs.org](https://nodejs.org/). To install node-js, download the macOS installer and execute it.
+
+Once you have installed the dependencies, please download [ovbox_0.24.2-1-24012f2_macOS-12.7.5_x86_64.tgz](https://github.com/gisogrimm/ov-client/releases/download/v0.24.2/ovbox_0.24.2-1-24012f2_macOS-12.7.5_x86_64.tgz). Once downloaded, doubleclick to unpack.
+
+![unpack downloaded file](macosdownloads.png)
+
+You can start *ovbox* by clicking on the ovbox icon. Depending on your security settings you might need to press the command key when starting it for the first time, or allow launching in the system settings.
+
+![start ovbox](macosovbox.png)
+
+### Installation via homebrew
+
+The ovbox can be installed via brew as a homebrew tap:
+
+```
+brew install gisogrimm/tab/ovbox
+```
+
+This will install all dependencies automatically.
+
+<a name="win"></a>
+## Windows
 
 A preliminary version for Windows can be found here:
-[[https://github.com/gisogrimm/ov-client/releases/tag/prerelease_win_v0.26.17]]
+[ov-client-0.27.1-206532d-windows.zip](https://github.com/gisogrimm/ov-client/releases/download/v0.27.1/ov-client-0.27.1-206532d-windows.zip)
 
-Download and unzip the zip file and double click the file `ovbox.bat'.
+Download and unzip the zip file and double click the file `ovbox.bat`.
 
 Please note that you may need to increase the jitter buffer length to
 work on Windows. The latency is likely to be much higher than using a
