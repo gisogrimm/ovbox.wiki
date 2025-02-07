@@ -4,7 +4,7 @@
 
 Um die ovbox (oder den ov-client für Linux) zu nutzen, brauchst du
 einen Zugang zur Webseite
-[https://box.orlandoviols.com/](https://box.orlandoviols.com/). Am
+[login.ovbox.de](https://login.ovbox.de/). Am
 besten legst du einen Account vor der Installation an, damit es später
 einfacher ist, das Gerät mit dem Account zu verbinden.
 
