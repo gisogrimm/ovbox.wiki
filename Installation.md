@@ -19,15 +19,15 @@ Installation available on:
 
 This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 
-Load the ovbox system onto the computer: [2024-05-24-raspios-buster-ovbox.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2024-05-24-raspios-buster-ovbox.img.xz) (677 MB).
+Load the ovbox system onto the computer: [2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` on Linux or MacOS, or `CertUtil -hashfile <file> MD5` on Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
 ```
-b2f79c3cf68cbd512f01844593494390  2024-05-24-raspios-buster-ovbox.img.xz
+8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz
 ```
 
-Now open the Raspberry Pi imager, select the system by clicking on ‘Operating System’ and then ‘Use custom’ (at the bottom of the list). Select the previously downloaded `2024-05-24-raspios-buster-ovbox.img.xz`. The SD card must then be selected. Press ‘write’ to write the system to the SD card. Please wait until the write process and the check have been completed.
+Now open the Raspberry Pi imager, select the system by clicking on ‘Operating System’ and then ‘Use custom’ (at the bottom of the list). Select the previously downloaded `2025-02-13-raspios-buster-ovbox-0.28.1.img.xz`. The SD card must then be selected. Press ‘write’ to write the system to the SD card. Please wait until the write process and the check have been completed.
 
 
 ![raspberry pi imager](imager_custom.png)

@@ -27,7 +27,7 @@ USB-Soundkarte). Auf dem Computer musst du den Raspberry Pi imager
 oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 
 Lade das ovbox System auf den Computer:
-[2024-05-24-raspios-buster-ovbox.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2024-05-24-raspios-buster-ovbox.img.xz) (677 MB).
+[2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
 hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
@@ -37,13 +37,13 @@ MacOS `md5sum <datei>` ein, oder unter Windows
 heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 
 ```
-b2f79c3cf68cbd512f01844593494390  2024-05-24-raspios-buster-ovbox.img.xz
+8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz
 ```
 
 Jetzt öffne den Raspberry Pi imager, wähle das System aus, indem du
 auf "Operating System" und dann "Use custom" (ganz unten in der Liste)
 klickst. Wähle das vorher heruntergeladene
-`2024-05-24-raspios-buster-ovbox.img.xz`
+`2025-02-13-raspios-buster-ovbox-0.28.1.img.xz`
 aus. Anschließend muss die SD-Karte ausgewählt werden. Mit "write"
 wird dann das System auf die SD-Karte geschrieben. Bitte warte, bis
 der Schreibvorgang und die Überprüfung abgeschlossen sind.
