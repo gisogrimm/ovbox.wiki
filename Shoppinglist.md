@@ -18,6 +18,10 @@ A micro-SD card is also needed:
 
 [SD card](https://www.berrybase.de/sandisk-extreme-micro-sdhc-a1-uhs-i-u3-speicherkarte-adapter-32gb)
 
+Network cable:
+
+[CAT 6 cable, slim](https://www.berrybase.de/cat-6-netzwerkkabel-u-utp-slim-weiss-laenge-5-0-m)
+
 
 You may also ask your local electronics shop.
 
