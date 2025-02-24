@@ -123,6 +123,8 @@ mit dem Account ist nur nach der ersten Installation nötig.
 
 ### Installation über apt repository (Ubuntu LTS / Debian) auf x86_64 and 32-Bit arm Prozessoren
 
+**Leider steht diese Art der Installation wegen eines Problems auf dem Server zur Zeit nicht zur Verfügung.**
+
 Es gibt die "ovbox" auch für LTS-Systeme (andere Debian-basierte Systeme können auch funktionieren). Öffne ein Terminal und gebe folgende Befehle ein:
 
 In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm):

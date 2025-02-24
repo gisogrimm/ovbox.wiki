@@ -83,6 +83,8 @@ Connect your device to your account as soon as possible so that it is not accide
 
 ### Installation via apt repository (Ubuntu LTS / Debian) on x86_64 and 32-Bit arm
 
+**Unfortunately this method is currently not available due to a server problem.**
+
 The ovbox is available for Ubuntu LTS and for other Debian-based systems, e.g. RaspiOS, as a binary package. This can be installed via the package manager of the operating system: 
 
 In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm), x86_64:
