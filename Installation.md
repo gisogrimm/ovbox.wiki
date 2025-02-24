@@ -19,15 +19,19 @@ Installation available on:
 
 This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 
-Load the ovbox system onto the computer: [2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).
+Load the ovbox system onto the computer:
+[2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.29.5/2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz) (886 MB)
+<!--[2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).-->
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` on Linux or MacOS, or `CertUtil -hashfile <file> MD5` on Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
 ```
-8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz
+eeaff271b45c8e7bba048dac619db3fa  2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz
 ```
 
-Now open the Raspberry Pi imager, select the system by clicking on ‘Operating System’ and then ‘Use custom’ (at the bottom of the list). Select the previously downloaded `2025-02-13-raspios-buster-ovbox-0.28.1.img.xz`. The SD card must then be selected. Press ‘write’ to write the system to the SD card. Please wait until the write process and the check have been completed.
+<!--8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz-->
+
+Now open the Raspberry Pi imager, select the system by clicking on ‘Operating System’ and then ‘Use custom’ (at the bottom of the list). Select the previously downloaded image file. The SD card must then be selected. Press ‘write’ to write the system to the SD card. Please wait until the write process and the check have been completed.
 
 
 ![raspberry pi imager](imager_custom.png)
@@ -35,11 +39,11 @@ Now open the Raspberry Pi imager, select the system by clicking on ‘Operating 
 
 Now remove the SD card from the card reader and insert it into the Raspberry Pi.
 
-Before switching on the Raspberry Pi, please make sure that it is
+Before switching on the Raspberry Pi, please make sure that
 
-- it is connected to the internet via a cable;
+- it is connected to the internet via a network cable;
 - a ‘class compliant’ USB sound card is connected (class compliant devices can be operated with the standard driver for USB sound cards and do not require any special drivers);
-- headphones are connected to the sound card;
+- headphones are connected to the phones output of the sound card;
 - the new SD card is inserted correctly.
 
 The Raspberry Pi can now be switched on. After about a minute, you should hear an announcement over the headphones and a new device should be displayed on the box.orlandoviols.com website. Now you can connect the device to your account: [wiki](https://github.com/gisogrimm/ovbox/wiki#connecting-your-device-with-your-account).
