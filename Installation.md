@@ -83,9 +83,14 @@ Connect your device to your account as soon as possible so that it is not accide
 
 ### Installation via apt repository (Ubuntu LTS / Debian) on x86_64 and 32-Bit arm
 
-**Unfortunately this method is currently not available due to a server problem.**
-
 The ovbox is available for Ubuntu LTS and for other Debian-based systems, e.g. RaspiOS, as a binary package. This can be installed via the package manager of the operating system: 
+
+
+In Ubuntu 24.04 (noble numbat), x86_64:
+
+    sudo apt install software-properties-common
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo tee /etc/apt/trusted.gpg.d/openmha-packaging.asc
+    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de noble universe'
 
 In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm), x86_64:
 
@@ -98,11 +103,12 @@ In Ubuntu 20.04 (focal, also Debian 11 bullseye), x86_64:
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de focal universe'
 
+<!--
 In Ubuntu 18.04 (bionic, also Debian 10 buster), x86_64:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de bionic universe'
-
+-->
 In Debian Buster on ARM (Raspberry Pi), 32-Bit arm:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
@@ -171,9 +177,10 @@ You can start *ovbox* by clicking on the ovbox icon. Depending on your security 
 
 ### Installation via homebrew
 
-The ovbox can be installed via brew as a homebrew tap:
+The ovbox can be installed via [brew](https://brew.sh/) as a homebrew tap:
 
 ```
+brew update
 brew install gisogrimm/tab/ovbox
 ```
 

@@ -127,6 +127,12 @@ mit dem Account ist nur nach der ersten Installation nötig.
 
 Es gibt die "ovbox" auch für LTS-Systeme (andere Debian-basierte Systeme können auch funktionieren). Öffne ein Terminal und gebe folgende Befehle ein:
 
+In Ubuntu 24.04 (noble numbat), x86_64:
+
+    sudo apt install software-properties-common
+    wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo tee /etc/apt/trusted.gpg.d/openmha-packaging.asc
+    sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de noble universe'
+
 In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm):
 
     sudo apt install software-properties-common
@@ -215,9 +221,10 @@ Bitte bedenke, dass die Gerätekennung unterschiedlich ist, je nachdem du im WLA
 
 ### Installation über homebrew
 
-Die ovbox kann über das homebrew System installiert werden:
+Die ovbox kann über das [homebrew](https://brew.sh/) System installiert werden:
 
 ```
+brew update
 brew install gisogrimm/tab/ovbox
 ```
 
