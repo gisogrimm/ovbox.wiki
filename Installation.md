@@ -20,13 +20,15 @@ Installation available on:
 This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 
 Load the ovbox system onto the computer:
-[2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.29.5/2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz) (886 MB)
+
+[2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.30.1/2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz) (893 MB)
+<!--[2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.29.5/2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz) (886 MB)-->
 <!--[2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).-->
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` on Linux or MacOS, or `CertUtil -hashfile <file> MD5` on Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
 ```
-eeaff271b45c8e7bba048dac619db3fa  2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz
+8e1a530ffacee3f2420a41b67de1d814  2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz
 ```
 
 <!--8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz-->

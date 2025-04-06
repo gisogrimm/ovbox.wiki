@@ -27,7 +27,10 @@ USB-Soundkarte). Auf dem Computer musst du den Raspberry Pi imager
 oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 
 Lade das ovbox System auf den Computer:
-[2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.29.5/2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz) (886 MB)
+
+[2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.30.1/2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz) (893 MB)
+
+<!--[2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.29.5/2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz) (886 MB)-->
 <!--[2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).-->
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
@@ -38,7 +41,7 @@ MacOS `md5sum <datei>` ein, oder unter Windows
 heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 
 ```
-eeaff271b45c8e7bba048dac619db3fa  2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz
+8e1a530ffacee3f2420a41b67de1d814  2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz
 ```
 <!--8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz-->
 
