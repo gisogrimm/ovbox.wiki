@@ -183,10 +183,10 @@ The ovbox can be installed via [brew](https://brew.sh/) as a homebrew tap:
 
 ```
 brew update
-brew install gisogrimm/tab/ovbox
+brew install gisogrimm/tap/ovbox
 ```
 
-This will install all dependencies automatically.
+This will install all dependencies automatically. To start the ovbox, open a terminal and type "ovbox".
 
 <a name="win"></a>
 ## Windows

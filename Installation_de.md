@@ -228,8 +228,10 @@ Die ovbox kann über das [homebrew](https://brew.sh/) System installiert werden:
 
 ```
 brew update
-brew install gisogrimm/tab/ovbox
+brew install gisogrimm/tap/ovbox
 ```
+
+Dadurch werden alle Abhängigkeiten automatisch installiert. Um die ovbox zu starten, öffne ein Terminal und gib "ovbox" ein.
 
 
 
