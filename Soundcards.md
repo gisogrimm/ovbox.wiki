@@ -56,8 +56,8 @@ well) can be used if after installation the instructions documented
 [here](https://www.hifiberry.com/docs/software/configuring-linux-3-18-x/)
 are followed.
 
-<a name="1">[1]</a> Seems to be unstable on Raspberry Pi. On Desktop
-PCs, block sizes of 48 samples at 48 kHz are no problem.
+<a name="1">[1]</a> Seems to be unstable on Raspberry Pi 4. On Desktop
+PCs and Raspberry Pi 5, block sizes of 48 samples at 48 kHz are no problem.
 
 <a name="2">[2]</a> Also supports 32 kHz which is very useful in case
 of low upstream bandwidth.
