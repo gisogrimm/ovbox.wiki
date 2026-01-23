@@ -17,18 +17,19 @@ Installation available on:
 
 ### Ready-made system for Raspberry Pi 4B
 
-This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
+This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), a micro-SD-card of at least 16 GB, an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 
 Load the ovbox system onto the computer:
 
-[2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.30.1/2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz) (893 MB)
+[2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.31.35-1/2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz)
+    <!--[2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.30.1/2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz) (893 MB)-->
 <!--[2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.29.5/2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz) (886 MB)-->
 <!--[2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).-->
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` on Linux or MacOS, or `CertUtil -hashfile <file> MD5` on Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
 ```
-8e1a530ffacee3f2420a41b67de1d814  2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz
+93170ca8005e1e03b71084bcd3ba3237  2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz
 ```
 
 <!--8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz-->
@@ -100,21 +101,22 @@ In Ubuntu 22.04 (jammy jellyfish, also Debian 12 bookworm), x86_64:
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo tee /etc/apt/trusted.gpg.d/openmha-packaging.asc
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de jammy universe'
 
+<!--
 In Ubuntu 20.04 (focal, also Debian 11 bullseye), x86_64:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de focal universe'
 
-<!--
 In Ubuntu 18.04 (bionic, also Debian 10 buster), x86_64:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     sudo apt-add-repository 'deb [arch=amd64] http://apt.hoertech.de bionic universe'
--->
+
 In Debian Buster on ARM (Raspberry Pi), 32-Bit arm:
 
     wget -qO- http://apt.hoertech.de/openmha-packaging.pub | sudo apt-key add -
     (echo "";echo "deb [arch=armhf] http://apt.hoertech.de bionic universe")|sudo tee -a /etc/apt/sources.list
+-->
 
 
 Then install the ov-client and all dependendies with

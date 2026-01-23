@@ -20,7 +20,7 @@ Die ovbox gibt es für:
 ### Fertiges System für den Raspberry Pi installieren
 
 Dies ist der einfachste Weg, eine ovbox zu installieren. Du brauchst
-dazu einen Computer (egal ob Windows-PC, Apple oder Linux-Computer),
+dazu einen Computer (egal ob Windows-PC, Apple oder Linux-Computer), eine Mikro-SD-Karte mit mindestens 16 GB Speicherplatz,
 einen SD-Kartenleser und eine ovbox (also einen Raspberry Pi mit
 USB-Soundkarte). Auf dem Computer musst du den Raspberry Pi imager
 ([https://www.raspberrypi.org/downloads/](https://www.raspberrypi.org/downloads/))
@@ -28,10 +28,7 @@ oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 
 Lade das ovbox System auf den Computer:
 
-[2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.30.1/2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz) (893 MB)
-
-<!--[2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.29.5/2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz) (886 MB)-->
-<!--[2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).-->
+[2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.31.35-1/2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz)
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
 hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
@@ -41,9 +38,8 @@ MacOS `md5sum <datei>` ein, oder unter Windows
 heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 
 ```
-8e1a530ffacee3f2420a41b67de1d814  2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz
+93170ca8005e1e03b71084bcd3ba3237  2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz
 ```
-<!--8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz-->
 
 Jetzt öffne den Raspberry Pi imager, wähle das System aus, indem du
 auf "Operating System" und dann "Use custom" (ganz unten in der Liste)
