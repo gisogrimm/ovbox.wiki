@@ -45,7 +45,7 @@ Um das Gerät einzuschalten, schließe einfach das Steckernetzteil des
 Raspberry Pi an die Steckdose an. Es dauert etwa eine Minute, bis die
 ovbox gestartet und eine Verbindung zum ovbox-Dienst hergestellt
 ist. Sobald die Soundkarte aktiviert ist (die Kontrollleuchte der
-Soundkarte leuchtet) kannst Du die Phantomspeisung einschalten.
+Soundkarte leuchtet) kannst Du die Phantomspeisung einschalten (+48V Knopf).
 
 Zum Ausschalten kann einfach das Netzteil von der Steckdose getrennt
 werden.

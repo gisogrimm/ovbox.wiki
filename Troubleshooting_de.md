@@ -1,5 +1,33 @@
 # Fehlerbehebungsanleitung für OVBOX-Systeme mit Raspberry Pi 4B
 
+## Ich kann die anderen Musiker hören, aber sie können mich nicht hören.
+
+Wenn Sie die anderen Musiker hören können, diese Sie jedoch nicht hören können, kann dies verschiedene Ursachen haben.
+
+1. **Paketverlust:**<br/>Auf der Seite „Statistiken” wird der Paketverlust in einer Matrix angezeigt. Wenn Ihr Verlust als Sender hoch ist (rot angezeigt), könnte dies bedeuten, dass Ihre Upload-Bandbreite nicht ausreicht. Sie können Ihre Internetverbindung mit Websites wie https://meter.net/ testen. Idealerweise sollte Ihre Upload- und Download-Bandbreite deutlich über 10 MBit/s liegen.
+
+    - Wenn Ihre Upload-Bandbreite zwischen 1 und 10 MBit/s liegt, gibt
+      es Möglichkeiten, die erforderliche Bandbreite zu
+      reduzieren. Sie könnten beispielsweise nur einen statt zwei
+      Audiokanäle senden. Wenn mehr als ein anderer Musiker beteiligt
+      ist, könnten Sie den „Peer-to-Peer”-Modus des Geräts
+      deaktivieren.  
+    - Wenn Sie ein mobiles Netzwerk verwenden (obwohl dies auch bei
+      anderen Verbindungstechnologien auftreten kann), ist die
+      Netzwerkadressübersetzung möglicherweise nicht
+      symmetrisch. Durch Deaktivieren des „Peer-to-Peer”-Modus wird
+      dieses Problem behoben.  
+    - Wenn die Upload-Bandbreite weit über 10
+      MBit/s liegt, aber dennoch Paketverluste auftreten, beschränkt
+      Ihr Internetprovider möglicherweise kleine Nachrichten
+      (z. B. SFR in Frankreich). Aktivieren Sie in diesem Fall
+      „TCP-Tunnel zum Server verwenden” und deaktivieren Sie den
+      „Peer-to-Peer”-Modus in den Experteneinstellungen.
+
+2. **Schlechte Verstärkungseinstellungen oder deaktivierte Phantomspeisung**<br/>
+Wenn Sie ein Kondensatormikrofon verwenden, müssen Sie wahrscheinlich die Phantomspeisung (+48V-Regler) aktivieren. Wenn die Verstärkung zu gering ist, erhöhen Sie sie mit den Verstärkungsreglern an Ihrem Audio-Interface, bis die Pegelanzeige während der Wiedergabe gelegentlich orange blinkt. Wenn die Pegelanzeige rot blinkt, verringern Sie die Verstärkung.
+
+
 ## Überprüfen der LEDs an deinem Raspberry Pi
 
 1. **So findest du die LEDs:**

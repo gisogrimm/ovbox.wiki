@@ -17,7 +17,7 @@ Die ovbox gibt es für:
 <a name="rpi"></a>
 ## Raspberry Pi
 
-### Fertiges System für den Raspberry Pi installieren
+### Fertiges System für den Raspberry Pi 4B und 5 installieren
 
 Dies ist der einfachste Weg, eine ovbox zu installieren. Du brauchst
 dazu einen Computer (egal ob Windows-PC, Apple oder Linux-Computer), eine Mikro-SD-Karte mit mindestens 16 GB Speicherplatz,

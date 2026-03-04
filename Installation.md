@@ -15,7 +15,7 @@ Installation available on:
 <a name="rpi"></a>
 ## Raspberry Pi
 
-### Ready-made system for Raspberry Pi 4B
+### Ready-made system for Raspberry Pi 4B and 5
 
 This is the easiest way to install an ovbox. You will need a computer (whether Windows PC, Apple or Linux computer), a micro-SD-card of at least 16 GB, an SD card reader and an ovbox (i.e. a Raspberry Pi with USB sound card). On the computer, you need to install the Raspberry Pi imager (https://www.raspberrypi.org/downloads/) or another programme for writing to the SD card.
 

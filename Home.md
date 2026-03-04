@@ -40,7 +40,7 @@ the device is turned on.
 To switch on the device, simply connect it with the power outlet. It
 takes about one minute to boot and connect to the service. Once the
 sound card is activated (the control light of the sound card is on),
-you may switch on the phantom power.
+you may switch on the phantom power (+48V knob).
 
 The correct way to power off the system depends on your device: The
 first generation contained a power off button to shut down the
