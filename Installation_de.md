@@ -28,7 +28,7 @@ oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 
 Lade das ovbox System auf den Computer:
 
-[2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.31.35-1/2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz)
+[2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.31.35-1/2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz) (1.2 GB)
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
 hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
