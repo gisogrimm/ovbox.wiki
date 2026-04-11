@@ -197,6 +197,21 @@ For the display of the web mixer, the package `node-js` is required.
 <a name="macos"></a>
 ## MacOS
 
+### Installation über homebrew
+
+Die ovbox kann über das *homebrew* System installiert werden. Dazu muss zunächst, falls noch nicht installiert, homebrew auf Deinem Mac installiert sein. Folge dazu den Installationsanweisungen auf [https://brew.sh/](https://brew.sh/). Dann gebe im Terminal diese Befehle ein:
+
+```
+brew update
+brew install gisogrimm/tap/ovbox
+ovbox_homebrew_postinstall
+```
+
+Dadurch werden alle Abhängigkeiten automatisch installiert. Die Installation kann sehr lange dauern, je nach Internetverbindung und Leistungsfähigkeit des Computers auch über eine Stunde.
+
+Um die ovbox zu starten, öffne ein Terminal und gib "ovbox" ein, oder wähle "ovbox" von den Anwendungen aus.
+
+
 ### Download der ovbox.app
 
 Die ovbox wurde unter macOS 12 (monterey) bis macOS 15 (Sequioa) getestet. Frühere Versionen von macOS werden wahrscheinlich nicht funktionieren.
@@ -217,17 +232,6 @@ Du kannst *ovbox* starten, indem du auf das ovbox-Symbol klickst. Beim ersten St
 ![start ovbox](macosovbox.png)
 
 Bitte bedenke, dass die Gerätekennung unterschiedlich ist, je nachdem du im WLAN bist oder ein Netzwerkkabel verwendest.
-
-### Installation über homebrew
-
-Die ovbox kann über das [homebrew](https://brew.sh/) System installiert werden:
-
-```
-brew update
-brew install gisogrimm/tap/ovbox
-```
-
-Dadurch werden alle Abhängigkeiten automatisch installiert. Um die ovbox zu starten, öffne ein Terminal und gib "ovbox" ein.
 
 
 
