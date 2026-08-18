@@ -28,7 +28,7 @@ oder ein anderes Programm zum Beschreiben der SD-Karte installieren.
 
 Lade das ovbox System auf den Computer:
 
-[2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.31.35-1/2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz) (1.2 GB)
+[2026-08-18-raspios-bookworm-arm64-ovbox-0.32.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.32.1.1/2026-08-18-raspios-bookworm-arm64-ovbox-0.32.1.img.xz) (1.28 GB)
 
 Wenn du sichergehen möchtest, dass der Download richtig funktioniert
 hat, kannst du die Integrität der Datei zu prüfen. Dazu musst du die
@@ -38,7 +38,7 @@ MacOS `md5sum <datei>` ein, oder unter Windows
 heruntergeladenen Datei. Die md5-Summe sollte diese sein:
 
 ```
-93170ca8005e1e03b71084bcd3ba3237  2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz
+4d554cb0924741538a9da9947195be03  2026-08-18-raspios-bookworm-arm64-ovbox-0.32.1.img.xz
 ```
 
 Jetzt öffne den Raspberry Pi imager, wähle das System aus, indem du

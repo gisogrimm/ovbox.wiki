@@ -21,15 +21,12 @@ This is the easiest way to install an ovbox. You will need a computer (whether W
 
 Load the ovbox system onto the computer:
 
-[2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.31.35-1/2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz) (1.2 GB)
-    <!--[2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.30.1/2021-05-07-raspios-buster-ovbox-0.30.1-armhf.img.xz) (893 MB)-->
-<!--[2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.29.5/2021-05-07-raspios-buster-armhf-lite-ovbox0.29.14.xz) (886 MB)-->
-<!--[2025-02-13-raspios-buster-ovbox-0.28.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.28.1/2025-02-13-raspios-buster-ovbox-0.28.1.img.xz) (422 MB).-->
+[2026-08-18-raspios-bookworm-arm64-ovbox-0.32.1.img.xz](https://github.com/gisogrimm/ov-client/releases/download/v0.32.1.1/2026-08-18-raspios-bookworm-arm64-ovbox-0.32.1.img.xz) (1.28 GB)
 
 If you want to make sure that the download worked correctly, you can check the integrity of the file. To do this, you need to calculate the md5sum - open the command line and enter `md5sum <file>` on Linux or MacOS, or `CertUtil -hashfile <file> MD5` on Windows. `<file>` is the full path to the downloaded file. The md5 sum should be this:
 
 ```
-93170ca8005e1e03b71084bcd3ba3237  2025-11-24-raspios-bookworm-arm64-lite-ovbox-0.31.35-aarch64.img.xz
+4d554cb0924741538a9da9947195be03  2026-08-18-raspios-bookworm-arm64-ovbox-0.32.1.img.xz
 ```
 
 <!--8a6ed03e825e63768184945e285e70c9  2025-02-13-raspios-buster-ovbox-0.28.1.img.xz-->
