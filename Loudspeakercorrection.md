@@ -30,11 +30,15 @@ To set up a pink noise generator in the ovbox, enter this code in the "User prov
 </session> 
 ```
 
+![pinknoisegen](pinknoisegen.png)
+
 Now visit the local web mixer application and open the "recorder" tab. To record both signals simultaneously:
-- For loudspeaker correction: Select the microphone input for the first channel, and the pink noise generator output as a second channel.
-- For headphone correction: Connect the output of the pink noise generator to the first channel (reference), and the artificial head/ear simulator microphone output to the second channel (test).
+- For loudspeaker correction: Select the microphone input (e.g., `system:capture_1`) for the first channel (test), and the pink noise generator output as a second channel (reference).
+- For headphone correction: Connect the output of the pink noise generator to the second channel (reference), and the artificial head/ear simulator microphone output to the first channel (test).
 
 Record several seconds of sound, then download the multi-channel file and process it with the TASCAR toolbox scripts.
+
+![recordpink](recordpink.png)
 
 ### For Loudspeaker Correction
 
@@ -85,6 +89,8 @@ The script outputs two lines:
 
 These values can be directly entered into the ovbox correction interface.
 
+![headphonecorr](headphonecorr.png)
+
 #### Example Usage
 
 ```bash
@@ -98,9 +104,56 @@ python tascar_get_spkgains_from_file.py reference.wav test.wav --bpo 6
 python tascar_get_spkgains_from_file.py reference.wav test.wav --cfmin 100 --cfmax 22000
 ```
 
+### MATLAB and GNU/Octave Usage
+
+The MATLAB/GNU/Octave function `tascar_get_spkgains_from_file.m` provides the same functionality as the Python script.
+
+#### Function Signature
+
+```matlab
+[vF, vG] = tascar_get_spkgains_from_file(fileref, filetest, cfmin, cfmax, bpo, overlap, channel_ref, channel_test)
+```
+
+#### Inputs
+
+- `fileref`: Path or name of the reference audio file.
+- `filetest`: Path or name of the test audio file.
+- `cfmin`: Minimum center frequency for analysis (Hz).
+- `cfmax`: Maximum center frequency for analysis (Hz).
+- `bpo`: Bands per octave.
+- `overlap`: Overlap factor for band analysis (typically 0.5).
+- `channel_ref`: Audio channel in reference file (1-based; optional, default: 1).
+- `channel_test`: Audio channel in test file (1-based; optional, default: 1).
+
+#### Outputs
+
+- `vF`: Vector of center frequencies (Hz).
+- `vG`: Vector of calculated gains (dB) corresponding to `vF`.
+
+#### Example Usage
+
+```matlab
+% Standard measurement with 3 bands per octave
+[freqs, gains] = tascar_get_spkgains_from_file('reference.wav', 'test.wav', 20, 20000, 3, 0.5);
+
+% High-resolution measurement with 6 bands per octave
+[freqs, gains] = tascar_get_spkgains_from_file('reference.wav', 'test.wav', 20, 20000, 6, 0.5);
+
+% Display results directly without returning variables
+tascar_get_spkgains_from_file('reference.wav', 'test.wav', 20, 20000, 3, 0.5);
+
+% Specify different channels for reference and test files
+[freqs, gains] = tascar_get_spkgains_from_file('reference.wav', 'test.wav', 20, 20000, 3, 0.5, 1, 2);
+```
+
+#### Implementation Notes
+
+The function uses the `tascar_bandlevels` helper function to calculate octave-band levels for both files and derives the gain as the difference (Reference - Test). If called without output arguments, the function displays the frequency vector and gain vector to the command window and clears the variables from the workspace.
+
 ### How It Works
 
-The script:
+The script/function:
+
 1. Loads both audio files and ensures they have matching sampling rates
 2. Extracts the specified channel from multi-channel files
 3. Converts integer audio data to floating-point format
