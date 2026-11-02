@@ -191,7 +191,7 @@ This will install all dependencies automatically. To start the ovbox, open a ter
 ## Windows
 
 A preliminary version for Windows can be found here:
-[ov-client-0.27.1-206532d-windows.zip](https://github.com/gisogrimm/ov-client/releases/download/v0.27.1/ov-client-0.27.1-206532d-windows.zip)
+[github.com/gisogrimm/ov-client/releases](https://github.com/gisogrimm/ov-client/releases/)
 
 Download and unzip the zip file and double click the file `ovbox.bat`.
 
